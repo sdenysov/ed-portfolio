@@ -11,7 +11,8 @@ interface OutcomeItem {
 export interface OutcomesConfig {
   title: string;
   subTitle: string;
-  intro: string;
+  intro?: string;
+  paragraphs?: string[];
   outcomes: OutcomeItem[];
 }
 

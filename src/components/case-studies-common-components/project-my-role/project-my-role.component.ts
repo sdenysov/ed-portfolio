@@ -84,9 +84,30 @@ export class ProjectMyRoleComponent {
         }
       ]
     },
-    [ProjectId.ESPORT_TRACKER]: {
-      roleDescription: '',
-      roles: []
+    [ProjectId.CAREPORT]: {
+      roleDescription: 'I was responsible for the end-to-end design process — from market research and competitive audit through brand identity, design system, wireframing, and high-fidelity page design.',
+      roles: [
+        {
+          title: '01',
+          name: 'Market research',
+          description: '– conducted a competitive audit of Canadian healthcare SaaS tools (Jane App Owl Practice, CHR, Telus Health). Identified brand and UX gaps in the existing market.'
+        },
+        {
+          title: '02',
+          name: 'Brand identity & design system',
+          description: '– developed the CarePort visual identity including color system, typography pairing, spacing tokens.'
+        },
+        {
+          title: '03',
+          name: 'UX & Copy strategy',
+          description: '– defined the pagestructure, section order, and narrative arc. Wrote all copy including headlines, problem cards, feature descriptions, pricing tiers, and FAQ.'
+        },
+        {
+          title: '04',
+          name: 'UI design',
+          description: '– produced high-fidelity designs in Figma – hero, problem cards, steps, specialties, testimonial, pricing, FAQ, and CTA banner ready for handoff.'
+        }
+      ]
     }
   };
 

@@ -70,9 +70,11 @@ export class ProjectProblemsComponent {
         'Routiq helps users make fast decisions, stay focused, and work efficiently. By breaking tasks into flows and suggesting the next best action based on behavior and context, Routiq reduces decision fatigue and builds consistent routines.'
       ]
     },
-    [ProjectId.ESPORT_TRACKER]: {
-      intro: '',
-      problems: []
+    [ProjectId.CAREPORT]: {
+      paragraphs: [
+        'Canadian allied health clinics: physiotherapy, psychology, chiropractic, massage therapy, rely on phone calls, paper intake forms, and manual billing. Existing tools like Jane App and Owl Practice serve practitioners well but offer little for patients to self-serve.',
+        'The challenge was not just designing a product, it was designing a landing page that could convince a skeptical clinic owner to trust a new platform with their patients\' data, their front desk workflow, and their revenue.'
+      ]
     }
   };
 

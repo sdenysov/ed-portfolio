@@ -1,5 +1,6 @@
 import { Routes } from '@angular/router';
 import { PAGES } from '../models/pages';
+import { caseStudyImagesResolver } from '../services/case-study-images.resolver';
 
 export const routes: Routes = [
   {
@@ -12,7 +13,8 @@ export const routes: Routes = [
   },
   {
     path: `${PAGES.WORK}/:id`,
-    loadComponent: () => import('../pages/project-detail/project-detail.component').then(m => m.ProjectDetailComponent)
+    loadComponent: () => import('../pages/project-detail/project-detail.component').then(m => m.ProjectDetailComponent),
+    resolve: { images: caseStudyImagesResolver }
   },
   {
     path: PAGES.ABOUT,

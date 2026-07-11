@@ -1,0 +1,94 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+// ========================================
+// CAREPORT — RESEARCH & DISCOVERY
+// ========================================
+
+.careport-research-discovery {
+  @include case-study-section;
+
+  ::ng-deep .section-header-title-section {
+    margin-bottom: 3.2rem;
+
+    .section-header-title {
+      @include case-study-section-title;
+    }
+  }
+}
+
+.header-subtitle {
+  max-width: 60%;
+  @include case-study-subsection-header-subtitle;
+}
+
+.intro-text {
+  @include typography-base($font-weight-regular, 1.8rem, 3rem);
+
+  @include tablet {
+    @include typography-base($font-weight-regular, 1.6rem, 2.6rem);
+  }
+
+  @include mobile {
+    max-width: 100%;
+    @include typography-base($font-weight-regular, 1.4rem, 2.4rem);
+  }
+}
+
+.subsection-container {
+  @include case-study-subsection-container;
+
+  ::ng-deep .section-header {
+    @include mobile {
+      margin-bottom: 2.4rem;
+    }
+
+    .section-header-title-section {
+      min-height: auto;
+    }
+
+    .section-header-title {
+      @include case-study-subsection-header-title;
+    }
+  }
+}
+
+.key-insight {
+  @include typography-base($font-weight-regular, 1.6rem, 2.6rem);
+  max-width: 60%;
+  margin-top: $spacing-base;
+
+  @include mobile {
+    max-width: 100%;
+    @include typography-base($font-weight-regular, 1.4rem, 2.4rem);
+  }
+}
+
+// ========================================
+// VISUAL AUDIT
+// ========================================
+
+.visual-audit-copy {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-small;
+  margin-bottom: 3.2rem;
+}
+
+.subsection-image {
+  @include case-study-subsection-image;
+}
+
+// ========================================
+// RESPONSIVE
+// ========================================
+
+@include mobile {
+  .header-subtitle {
+    max-width: 100%;
+  }
+
+  .key-insight {
+    max-width: 100%;
+  }
+}

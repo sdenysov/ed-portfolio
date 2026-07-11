@@ -49,7 +49,14 @@ export class ProjectGoalsComponent {
         'The goal of the app is to help people make faster decisions about what to do next, stay focused, and work more efficiently. Instead of manually choosing tasks, users receive dynamic suggestions based on their flows, habits, and behavior. This reduces decision fatigue and helps them maintain momentum without overthinking.'
       ]
     },
-    [ProjectId.ESPORT_TRACKER]: {}
+    [ProjectId.CAREPORT]: {
+      goals: [
+        { description: 'Design a landing page that converts clinic owners, not patients into CarePort trial signups.' },
+        { description: 'Establish a credible, distinct brand identity that stands apart from blue-dominant healthcare SaaS competitors.' },
+        { description: 'Communicate four product pillars clearly: booking, intake forms, billing, and patient self-serve in one coherent narrative.' },
+        { description: 'Deliver a design system that scales directly into the SaaS patient portal as a second phase.' }
+      ]
+    }
   };
 
   get config(): GoalsConfig {

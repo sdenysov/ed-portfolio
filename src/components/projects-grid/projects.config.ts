@@ -1,6 +1,6 @@
 export enum ProjectId {
   PROJECT_MANAGEMENT = 'project-management',
-  ESPORT_TRACKER = 'esports-tracker',
+  CAREPORT = 'careport',
   ROUTIQ = 'routiq'
 }
 
@@ -25,9 +25,9 @@ export const projects: Project[] = [
     type: 'mobile-app'
   },
   {
-    id: ProjectId.ESPORT_TRACKER,
-    title: 'Esports games tracker web app',
-    image: 'images/esports-tracker-preview.png',
+    id: ProjectId.CAREPORT,
+    title: 'CarePort – B2B SaaS landing page',
+    image: 'images/careport-preview.png',
     type: 'web-app'
   }
 ];

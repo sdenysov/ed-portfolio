@@ -13,7 +13,7 @@
             </li>
           }
         </ul>
-      } @else if (projectId === ProjectId.ROUTIQ && config.paragraphs) {
+      } @else if ((projectId === ProjectId.ROUTIQ || projectId === ProjectId.CAREPORT) && config.paragraphs) {
         <div class="problems-copy">
           @for (paragraph of config.paragraphs; track paragraph) {
             <p class="problem-paragraph">

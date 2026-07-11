@@ -25,7 +25,7 @@ export class ProjectsGridComponent {
   constructor(private router: Router) {}
 
   onProjectClick(project: Project) {
-    // Pass the current URL as state to the project detail page
+    window.scrollTo({ top: 0, behavior: 'smooth' });
     this.router.navigate([PAGES.WORK, project.id], {
       state: { previousUrl: this.router.url }
     });

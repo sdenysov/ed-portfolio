@@ -11,5 +11,6 @@ export { ProjectProblemsComponent } from './case-studies-common-components/proje
 export { ProjectGoalsComponent } from './case-studies-common-components/project-goals/project-goals.component';
 export { ProjectMyRoleComponent } from './case-studies-common-components/project-my-role/project-my-role.component';
 export { RoutiqComponent } from './routiq/routiq.component';
+export { CareportComponent } from './careport/careport.component';
 export { ExploreMoreComponent } from './explore-more/explore-more.component';
 export { ContactFormComponent } from './contact-form/contact-form.component';

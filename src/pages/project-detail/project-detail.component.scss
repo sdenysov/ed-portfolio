@@ -195,6 +195,8 @@
 
 @include mobile {
   .project-detail {
+    padding-top: $spacing-base;
+
     .container-fluid {
       padding: 0 1.2rem;
     }

@@ -7,13 +7,21 @@
   </div>
 
   <div class="outcomes-content">
-    <p class="outcomes-intro">{{ outcomesConfig.intro }}</p>
-    <ul class="outcomes-list">
-      @for (outcome of outcomesConfig.outcomes; track outcome.title) {
-        <li class="outcome-item">
-          <strong>{{ outcome.title }}</strong> – {{ outcome.description }}
-        </li>
+    @if (outcomesConfig.paragraphs) {
+      @for (paragraph of outcomesConfig.paragraphs; track paragraph) {
+        <p class="outcomes-intro">{{ paragraph }}</p>
       }
-    </ul>
+    } @else if (outcomesConfig.intro) {
+      <p class="outcomes-intro">{{ outcomesConfig.intro }}</p>
+    }
+    @if (outcomesConfig.outcomes.length) {
+      <ul class="outcomes-list">
+        @for (outcome of outcomesConfig.outcomes; track outcome.title) {
+          <li class="outcome-item">
+            <strong>{{ outcome.title }}</strong> – {{ outcome.description }}
+          </li>
+        }
+      </ul>
+    }
   </div>
 </section>

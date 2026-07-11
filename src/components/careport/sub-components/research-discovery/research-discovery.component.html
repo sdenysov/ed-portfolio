@@ -1,0 +1,29 @@
+<section class="careport-research-discovery">
+  <app-section-header [section]="SECTION.CAREPORT_RESEARCH_DISCOVERY">
+    <p slot="subtitle" class="intro-text header-subtitle">{{ introText }}</p>
+  </app-section-header>
+
+  <!-- Competitor Analysis -->
+  <div class="subsection-container">
+    <app-section-header [section]="SECTION.CAREPORT_COMPETITOR_ANALYSIS">
+    </app-section-header>
+
+    <img [src]="competitorAnalysisImageSrc" alt="" class="img-fluid subsection-image">
+
+    <p class="key-insight">
+      <strong>Key insight:</strong> {{ keyInsight }}
+    </p>
+  </div>
+
+  <!-- Visual Audit -->
+  <div class="subsection-container">
+    <app-section-header [section]="SECTION.CAREPORT_VISUAL_AUDIT">
+    </app-section-header>
+
+    <div class="visual-audit-copy">
+      @for (paragraph of visualAuditParagraphs; track paragraph) {
+        <p class="header-subtitle">{{ paragraph }}</p>
+      }
+    </div>
+  </div>
+</section>

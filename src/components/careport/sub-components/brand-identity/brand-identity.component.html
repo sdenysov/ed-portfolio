@@ -1,0 +1,45 @@
+<section class="careport-brand-identity">
+  <app-section-header [section]="SECTION.CAREPORT_BRAND_IDENTITY">
+    <p slot="subtitle" class="intro-text header-subtitle">{{ introText }}</p>
+  </app-section-header>
+
+  <!-- Colors -->
+  <div class="subsection-container">
+    <app-section-header [section]="SECTION.CAREPORT_COLORS">
+      <p slot="subtitle" class="header-subtitle">{{ colors.subtitle }}</p>
+    </app-section-header>
+    <img [src]="colors.imageSrc" alt="" class="img-fluid subsection-image">
+  </div>
+
+  <!-- Typography -->
+  <div class="subsection-container">
+    <app-section-header [section]="SECTION.CAREPORT_TYPOGRAPHY">
+      <p slot="subtitle" class="header-subtitle">{{ typography.subtitle }}</p>
+    </app-section-header>
+    <img [src]="typography.imageSrc" alt="" class="img-fluid subsection-image">
+  </div>
+
+  <!-- Spacing system -->
+  <div class="subsection-container">
+    <app-section-header [section]="SECTION.CAREPORT_SPACING_SYSTEM">
+      <p slot="subtitle" class="header-subtitle">{{ spacingSystem.subtitle }}</p>
+    </app-section-header>
+    <img [src]="spacingSystem.imageSrc" alt="" class="img-fluid subsection-image">
+  </div>
+
+  <!-- Corner radius system -->
+  <div class="subsection-container">
+    <app-section-header [section]="SECTION.CAREPORT_CORNER_RADIUS">
+      <p slot="subtitle" class="header-subtitle">{{ cornerRadius.subtitle }}</p>
+    </app-section-header>
+    <img [src]="cornerRadius.imageSrc" alt="" class="img-fluid subsection-image">
+  </div>
+
+  <!-- Cards -->
+  <div class="subsection-container">
+    <app-section-header [section]="SECTION.CAREPORT_CARDS">
+      <p slot="subtitle" class="header-subtitle">{{ cards.subtitle }}</p>
+    </app-section-header>
+    <img [src]="cards.imageSrc" alt="" class="img-fluid subsection-image">
+  </div>
+</section>

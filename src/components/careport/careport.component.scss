@@ -1,0 +1,37 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+// ========================================
+// CAREPORT COMPONENT
+// ========================================
+
+.careport {
+}
+
+.overview-image {
+  width: 100%;
+
+  @include tablet {
+    margin-top: $spacing-base;
+  }
+}
+
+// ========================================
+// RESPONSIVE DESIGN
+// ========================================
+
+@include tablet {
+  .careport {
+    .container-fluid {
+      padding: 0 2.4rem;
+    }
+  }
+}
+
+@include mobile {
+  .careport {
+    .container-fluid {
+      padding: 0 1.2rem;
+    }
+  }
+}
