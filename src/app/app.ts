@@ -27,6 +27,9 @@ export class App {
       ),
       takeUntilDestroyed(this.destroyRef)
     ).subscribe(event => {
+      if (event instanceof NavigationStart) {
+        window.scrollTo(0, 0);
+      }
       this.isRouteLoading = event instanceof NavigationStart;
     });
   }

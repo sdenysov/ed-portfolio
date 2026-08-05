@@ -10,7 +10,11 @@
     @for (item of subtitleItems; track item.text) {
       <div class="project-subtitle-item">
         <span>{{ item.text }}</span>
-        <span>{{ item.value }}</span>
+        @if (item.href) {
+          <a class="project-subtitle-link" [href]="item.href" target="_blank" rel="noopener noreferrer">{{ item.value }}</a>
+        } @else {
+          <span>{{ item.value }}</span>
+        }
       </div>
     }
   </div>

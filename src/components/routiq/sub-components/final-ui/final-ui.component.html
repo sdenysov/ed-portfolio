@@ -37,10 +37,6 @@
       </div>
     </app-section-header>
 
-    <div class="images-container">
-      @for (image of createRoutineFlowRoutiq.images; track image) {
-        <img [src]="image" [alt]="" class="img-fluid subsection-image">
-      }
-    </div>
+    <img [src]="createRoutineFlowRoutiq.image" [alt]="" class="img-fluid subsection-image">
   </div>
 </section>

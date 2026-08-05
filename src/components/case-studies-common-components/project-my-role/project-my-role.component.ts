@@ -85,27 +85,27 @@ export class ProjectMyRoleComponent {
       ]
     },
     [ProjectId.CAREPORT]: {
-      roleDescription: 'I was responsible for the end-to-end design process — from market research and competitive audit through brand identity, design system, wireframing, and high-fidelity page design.',
+      roleDescription: 'I was responsible for the entire process, solo, from positioning and page structure through visual design and the live build, working with Claude Design at every stage instead of a design tool or a dev handoff.',
       roles: [
         {
           title: '01',
-          name: 'Market research',
-          description: '– conducted a competitive audit of Canadian healthcare SaaS tools (Jane App Owl Practice, CHR, Telus Health). Identified brand and UX gaps in the existing market.'
+          name: 'Positioning',
+          description: '– looked at how consumer health and wellness products earn trust with no existing brand history. Identified where most of them overcorrect — too clinical or too soft — and where Portál needed to sit instead.'
         },
         {
           title: '02',
-          name: 'Brand identity & design system',
-          description: '– developed the CarePort visual identity including color system, typography pairing, spacing tokens.'
+          name: 'Brand & design system',
+          description: '– carried the color system forward and updated the typeface to DM Sans, keeping the palette but sharpening the type for a calmer, more consumer-facing feel.'
         },
         {
           title: '03',
           name: 'UX & Copy strategy',
-          description: '– defined the pagestructure, section order, and narrative arc. Wrote all copy including headlines, problem cards, feature descriptions, pricing tiers, and FAQ.'
+          description: '– defined the page structure and narrative order — hero, pillars, how-it-works, dashboard, testimonial, FAQ, CTA. Wrote all copy, including headlines, feature descriptions, and FAQ answers.'
         },
         {
           title: '04',
-          name: 'UI design',
-          description: '– produced high-fidelity designs in Figma – hero, problem cards, steps, specialties, testimonial, pricing, FAQ, and CTA banner ready for handoff.'
+          name: 'UI design & build',
+          description: '– designed and built the live site directly with Claude, no separate design file, no handoff. Went straight from structure and copy to a responsive, deployed page.'
         }
       ]
     }

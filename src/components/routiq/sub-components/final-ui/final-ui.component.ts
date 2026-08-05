@@ -25,13 +25,13 @@ export class FinalUiComponent {
       {
         name: 'Sign up',
         images: [
-          'images/routiq/final-ui/sign-up.png'
+          'images/routiq/final-ui/sign-up.webp'
         ]
       },
       {
         name: 'Personalized onboarding',
         images: [
-          'images/routiq/final-ui/onboarding.png'
+          'images/routiq/final-ui/onboarding.webp'
         ]
       }
     ]
@@ -39,22 +39,19 @@ export class FinalUiComponent {
   todayRoutiq = {
     subtitle:
       'The Today tab acts as the main workspace and central overview of the Routiq experience. The screen combines personalized task recommendations, upcoming priorities, and routine progress into a lightweight and easy-to-scan layout designed to reduce decision fatigue and support daily focus.',
-    image: 'images/routiq/final-ui/today.png'
+    image: 'images/routiq/final-ui/today.webp'
   };
   routineOverviewRoutiq = {
     subtitle:
       'The routine overview page provides users with a detailed view of their workflow structure, progress, and connected tasks. The screen was designed to help users understand where they are within a process, what steps are completed, and which actions should be prioritized next.',
-    image: 'images/routiq/final-ui/routine-overview.png'
+    image: 'images/routiq/final-ui/routine-overview.webp'
   };
   createRoutineFlowRoutiq = {
     subtitle:
       'The routine creation flow was designed to simplify the process of building structured workflows without overwhelming users. The experience guides users through defining goals, adding workflow steps, and optionally connecting task dependencies to create more intentional and guided progression paths.',
     description:
       'By breaking the setup process into smaller stages, the flow helps users organize complex routines in a more intuitive way while supporting flexibility for different planning styles and productivity needs.',
-    images: [
-      'images/routiq/final-ui/create-flow1.png',
-      'images/routiq/final-ui/create-flow2.png'
-    ]
+    image: 'images/routiq/final-ui/create-flow.webp'
   };
 }
 

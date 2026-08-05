@@ -14,30 +14,24 @@ import { SECTION } from '../../../section-header/section-header.config';
 export class CareportBrandIdentityComponent {
   SECTION = SECTION;
 
-  introText = 'CarePort\'s visual language sits between clinical precision and human warmth. The system was built mobile-first and designed to extend directly into the patient portal as phase two.';
-
   colors = {
-    subtitle: 'Five core values built around three roles: ink for text and structure, green for action and brand, and tinted accents for status and hierarchy. The warm light grey background keeps extended reading sessions comfortable.',
-    imageSrc: 'images/care-port/brand-identity/colors.png'
+    subtitle: 'A minimal, three-token palette — deep green for action, near-black for text, and a warm off-white for background. Carried over unchanged from the original system: no new colors, no new roles, just fewer of them. For a page built to feel calm rather than corporate, restraint was the point, one action color instead of five, one background instead of a status-tint system.',
+    imageSrc: 'images/care-port/brand-identity/colors.webp'
   };
 
   typography = {
-    subtitle: 'Plus Jakarta Sans is used across all roles — headline and body. Its geometric construction with humanist details makes it highly legible at small sizes while retaining personality at display scale. A single typeface keeps the system lean without sacrificing range.',
-    imageSrc: 'images/care-port/brand-identity/typography.png'
+    subtitle: 'DM Sans is used across all roles — headline and body. It\'s a warmer, rounder letterform than the original softer edges instead of sharp SaaS-standard geometry which does a lot of the "calm, human, consumer-facing" work on its own, before a single word of copy is read.',
+    imageSrc: 'images/care-port/brand-identity/typography.webp'
   };
 
   spacingSystem = {
     subtitle: 'The spacing system is built on an 8px base unit, creating a consistent visual rhythm across web and mobile interfaces. Every value is a multiple of 8, which aligns naturally with most device pixel densities and reduces visual inconsistency between design and development.',
-    imageSrc: 'images/care-port/brand-identity/spacing.png'
+    imageSrc: 'images/care-port/brand-identity/spacing.webp'
   };
 
   cornerRadius = {
-    subtitle: 'CarePort uses a soft corner radius system to create a modern, approachable, and visually calm experience. Rounded corners help reduce visual sharpness and support the app\'s focus on clarity and ease of use.',
-    imageSrc: 'images/care-port/brand-identity/corner.png'
+    subtitle: 'Four radius tokens, from a tight 16px on small mobile cards up to a full 100px pill on buttons and nav chips. The rounder end of the scale pills and 32px feature panels sets the tone more than the smaller ones: soft, approachable shapes instead of sharp SaaS corners.',
+    imageSrc: 'images/care-port/brand-identity/corner.webp'
   };
 
-  cards = {
-    subtitle: 'Cards are the primary container unit across the CarePort interface. They group related content into self-contained, scannable blocks reducing cognitive load and establishing clear visual hierarchy on information-dense screens.',
-    imageSrc: 'images/care-port/brand-identity/cards.png'
-  };
 }

@@ -26,7 +26,7 @@ export const projects: Project[] = [
   },
   {
     id: ProjectId.CAREPORT,
-    title: 'CarePort – B2B SaaS landing page',
+    title: 'Portál – B2C web app landing page',
     image: 'images/careport-preview.png',
     type: 'web-app'
   }

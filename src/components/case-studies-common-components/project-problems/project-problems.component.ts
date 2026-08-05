@@ -61,7 +61,7 @@ export class ProjectProblemsComponent {
             'some existing elements weren’t flexible or adaptive, forcing teams to create one-off solutions instead of reusing patterns.'
         }
       ],
-      imageSrc: 'images/project-management-design-system/problems-before.png',
+      imageSrc: 'images/project-management-design-system/problems-before.webp',
       imageAlt: 'Problems before design system implementation'
     },
     [ProjectId.ROUTIQ]: {
@@ -72,8 +72,8 @@ export class ProjectProblemsComponent {
     },
     [ProjectId.CAREPORT]: {
       paragraphs: [
-        'Canadian allied health clinics: physiotherapy, psychology, chiropractic, massage therapy, rely on phone calls, paper intake forms, and manual billing. Existing tools like Jane App and Owl Practice serve practitioners well but offer little for patients to self-serve.',
-        'The challenge was not just designing a product, it was designing a landing page that could convince a skeptical clinic owner to trust a new platform with their patients\' data, their front desk workflow, and their revenue.'
+        'Patients managing their healthcare today are stuck switching between phone calls, disconnected patient portals, and paper with no single place to see what\'s coming up or what\'s changed.',
+        'Most consumer health landing pages solve this by leaning into one of two extremes: clinical and sterile, which reads as trustworthy but cold, or softly "wellness"-branded, which reads as warm but not credible for something as serious as lab results and appointments. Neither builds the kind of trust needed to get someone to hand over their healthcare to a product they\'ve never heard of.'
       ]
     }
   };

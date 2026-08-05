@@ -58,7 +58,7 @@ export class RoutiqComponent {
     { text: '(Year)', value: '2025' }
   ];
 
-  overviewImageSrc = 'images/routiq/routiq-section.png';
+  overviewImageSrc = 'images/routiq/routiq-section.webp';
 
   outcomesConfig: OutcomesConfig = {
     title:

@@ -13,7 +13,6 @@ import { ProjectMyRoleComponent } from '../case-studies-common-components/projec
 import { OutcomesComponent, OutcomesConfig } from '../case-studies-common-components/outcomes/outcomes.component';
 import { CareportResearchDiscoveryComponent } from './sub-components/research-discovery/research-discovery.component';
 import { CareportBrandIdentityComponent } from './sub-components/brand-identity/brand-identity.component';
-import { CareportFinalUiComponent } from './sub-components/final-ui/final-ui.component';
 
 @Component({
   selector: 'app-careport',
@@ -27,7 +26,6 @@ import { CareportFinalUiComponent } from './sub-components/final-ui/final-ui.com
     ProjectMyRoleComponent,
     CareportResearchDiscoveryComponent,
     CareportBrandIdentityComponent,
-    CareportFinalUiComponent,
     OutcomesComponent
   ],
   templateUrl: './careport.component.html',
@@ -36,30 +34,30 @@ import { CareportFinalUiComponent } from './sub-components/final-ui/final-ui.com
 })
 export class CareportComponent {
   currentProjectId = ProjectId.CAREPORT;
-  projectTitle = 'CarePort – B2B SaaS landing page';
+  projectTitle = 'Portál – B2C web app landing page';
 
   overviewSubtitleItem: ProjectCaseStudyOverviewItem = {
     text: '(Overview)',
     value:
-      'CarePort is a patient self-serve portal for Canadian allied health clinics. This case study covers the end-to-end design of the B2B marketing landing page — built to convert clinic owners and practice managers into trial signups.\n\nThe project involved brand identity development, design system creation, copywriting strategy, and high-fidelity page design — from initial wireframing in Relume through to final visual design in Figma.'
+      'I designed and built Portál entirely on my own — no team, no dev handoff. I used Claude as my design and development partner from the first wireframe to the deployed site, writing the copy, building the component system, and shipping the front-end myself.\n\nPortál is a landing page concept for a consumer health app that brings appointments, lab results, and care insights into one place. Portál speaks to an individual patient — the goal here was calm, not authority.'
   };
 
   subtitleItems: ProjectCaseStudyHeaderItem[] = [
     { text: '(Industry)', value: 'Healthcare' },
-    { text: '(Product type)', value: 'B2B SaaS landing page concept' },
-    { text: '(Service)', value: 'Brand identity, UX strategy, UI design, copywriting' },
-    { text: '(Tools & AI)', value: 'Figma, Claude, Relume' },
-    { text: '(Year)', value: '2026' }
+    { text: '(Product type)', value: 'B2C web app landing page concept' },
+    { text: '(Service)', value: 'UX/UI design, front-end build, copywriting' },
+    { text: '(Tools & AI)', value: 'Claude Design' },
+    { text: '(Year)', value: '2026' },
+    { text: '(Link to website)', value: 'https://portallandingsite.netlify.app', href: 'https://portallandingsite.netlify.app' }
   ];
 
-  overviewImageSrc = 'images/care-port/careport-section.png';
+  overviewImageSrc = 'images/care-port/careport-section.webp';
 
   outcomesConfig: OutcomesConfig = {
-    title: '"Less admin. More care."',
-    subTitle: 'Less admin. More care is not just the product motto. It shaped every design decision on this page',
+    title: '"Your health, finally in your hands."',
+    subTitle: 'Portál\'s own line ended up describing the process as much as the product — the goal from day one was to hand off complexity, not add to it, in the build as much as the interface.',
     paragraphs: [
-      'Competitive audit revealed that every existing tool is built for practitioners, not patients. CarePort\'s patient-first portal sold B2B became the differentiating angle, a positioning gap no competitor currently occupies in the Canadian allied health space.',
-      'Every section was sequenced to match the clinic owner\'s real decision journey from problem recognition to social proof to pricing to commitment. Each section has a single conversion job and hands off directly to the next without dead ends.'
+      'This was a solo project, not a shipped product with live user data, so this section is a reflection rather than a metrics readout. Building the entire path — research, brand, copy, and code — alone with Claude proved out a workflow: one person can take a product from a positioning question to a deployed, responsive site without ever opening a separate design tool.'
     ],
     outcomes: []
   };

@@ -34,6 +34,10 @@
   gap: $spacing-xs;
   max-width: 50%;
 
+  p {
+    white-space: pre-line;
+  }
+
   @include tablet {
     max-width: 90%;
   }
@@ -62,5 +66,15 @@
       max-width: 16.3rem;
       text-align: right;
     }
+  }
+}
+
+.project-subtitle-link {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.2rem;
+
+  &:hover {
+    opacity: 0.7;
   }
 }

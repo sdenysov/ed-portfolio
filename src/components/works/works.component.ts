@@ -6,6 +6,7 @@ import {SECTION} from '../section-header/section-header.config';
 import { Router } from '@angular/router';
 import { PAGES } from '../../models/pages';
 import { ScrollAnimationDirective } from '../../directives/scroll-animation.directive';
+import { ProjectId } from '../projects-grid/projects.config';
 
 @Component({
   selector: 'app-works',
@@ -17,6 +18,8 @@ import { ScrollAnimationDirective } from '../../directives/scroll-animation.dire
 })
 export class WorksComponent {
   SECTION = SECTION;
+
+  projectId = ProjectId;
 
   constructor(private router: Router) {}
 

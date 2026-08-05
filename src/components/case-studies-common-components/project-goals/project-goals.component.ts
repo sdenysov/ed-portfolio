@@ -51,10 +51,10 @@ export class ProjectGoalsComponent {
     },
     [ProjectId.CAREPORT]: {
       goals: [
-        { description: 'Design a landing page that converts clinic owners, not patients into CarePort trial signups.' },
-        { description: 'Establish a credible, distinct brand identity that stands apart from blue-dominant healthcare SaaS competitors.' },
-        { description: 'Communicate four product pillars clearly: booking, intake forms, billing, and patient self-serve in one coherent narrative.' },
-        { description: 'Deliver a design system that scales directly into the SaaS patient portal as a second phase.' }
+        { description: 'Design a landing page that feels calm and human, not clinical matching Portál\'s "healthcare, designed around people" positioning.' },
+        { description: 'Communicate three product pillars clearly (appointments, lab results, personalized insights) in a single coherent narrative.' },
+        { description: 'Convert an anonymous first-time visitor into a signup, without any existing brand trust to lean on.' },
+        { description: 'Prove out a solo, end-to-end design-to-code workflow, going from concept to a live, responsive site without a design tool or a dev handoff, using Claude Design as the build partner at every stage.' }
       ]
     }
   };

@@ -4,6 +4,7 @@ import { CommonModule } from '@angular/common';
 export interface ProjectCaseStudyHeaderItem {
   text: string;
   value: string;
+  href?: string;
 }
 
 export interface ProjectCaseStudyOverviewItem {

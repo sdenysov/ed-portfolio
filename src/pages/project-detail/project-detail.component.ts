@@ -18,7 +18,7 @@ import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 })
 export class ProjectDetailComponent {
   project: Project | null = null;
-  backButtonText: string = 'All case studies ';
+  backButtonText: string = 'All case studies';
   ProjectId = ProjectId; // Expose enum to template
 
   // Project data (same as in projects-grid)
@@ -31,10 +31,12 @@ export class ProjectDetailComponent {
     private location: Location,
     private cdr: ChangeDetectorRef
   ) {
-    // Get the previous URL from router state or browser history
-    const navigation = this.router.getCurrentNavigation();
-    if (navigation?.extras?.state?.['previousUrl']) {
-      this.previousUrl = navigation.extras.state['previousUrl'];
+    // Get the previous URL from router state.
+    // getCurrentNavigation() is null for lazy-loaded components with resolvers
+    // because navigation completes before the component is instantiated.
+    const state = this.router.lastSuccessfulNavigation?.extras?.state;
+    if (state?.['previousUrl']) {
+      this.previousUrl = state['previousUrl'];
     }
 
     // Subscribe to route parameter changes to handle navigation between projects
@@ -44,24 +46,12 @@ export class ProjectDetailComponent {
     ).subscribe(params => {
       const projectId = params.get('id');
       this.project = this.projects.find(p => p.id === projectId) || null;
-      
-      // Update previousUrl to current project page for proper back navigation
-      const navigation = this.router.getCurrentNavigation();
-      if (navigation?.extras?.state?.['previousUrl']) {
-        this.previousUrl = navigation.extras.state['previousUrl'];
-      } else if (this.project) {
-        // If navigating from another project, set previousUrl to that project
-        this.previousUrl = `/${PAGES.WORK}/${this.project.id}`;
-      }
-      
+
       // Update back button text based on where user came from
       this.updateBackButtonText();
       
       // Trigger change detection
       this.cdr.markForCheck();
-      
-      // Scroll to top when project changes
-      window.scrollTo(0, 0);
     });
   }
 

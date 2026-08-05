@@ -11,7 +11,7 @@
   border-bottom: $border-width solid $main-color;
 
   .styles-tokens-image {
-    margin-bottom: 6.4rem;
+    margin-bottom: 9.6rem;
 
     @include mobile {
       margin-bottom: 4rem;
@@ -33,7 +33,7 @@
   }
 
   .header-subtitle {
-    max-width: 75%;
+    max-width: 65%;
 
     @include tablet {
       max-width: 90%;
@@ -71,7 +71,7 @@
   .spacing-system-container,
   .shadows-container,
   .icons-container {
-    margin-top: 6.4rem;
+    margin-top: 9.6rem;
 
     @include mobile {
       margin-top: 4rem;

@@ -14,14 +14,8 @@ import { SECTION } from '../../../section-header/section-header.config';
 export class CareportResearchDiscoveryComponent {
   SECTION = SECTION;
 
-  introText = 'I started by mapping the Canadian allied health SaaS landscape to understand what clinic owners already use, what they trust visually, and where the gaps are.';
-
-  competitorAnalysisImageSrc = 'images/care-port/competitors.png';
-
-  keyInsight = 'every competitor is built for the clinic. None leads with the patient experience as the product. CarePort\'s positioning as a patient-facing portal, sold B2B is the differentiated angle.';
-
-  visualAuditParagraphs = [
-    'Across all competitors, the dominant visual language is: blue primary palette, white background, stock photography of smiling practitioners, and generic SaaS layouts.',
-    'This defined the CarePort design direction: dark slate navy hero (clinical authority without coldness), sage green accent (health, action, calm), warm off-white surfaces (premium, human, not sterile).'
+  paragraphs = [
+    'Before designing, I looked at how consumer health and wellness products position themselves to a first-time visitor, where the trust actually comes from when there\'s no clinic, doctor, or brand history to lean on. The pattern was consistent: the products that felt credible did it through restraint, quiet color, generous space, real product screens instead of stock photography, not through clinical signaling or wellness clichés.',
+    'Key insight: for a consumer health product with no existing trust to borrow, the interface itself has to do the reassuring — calm pacing, real UI, and plain language do more to build confidence than any badge or claim on the page.'
   ];
 }
