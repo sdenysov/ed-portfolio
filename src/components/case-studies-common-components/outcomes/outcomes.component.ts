@@ -55,4 +55,3 @@ export class OutcomesComponent {
   SECTION = SECTION;
 }
 
-// Made with Bob

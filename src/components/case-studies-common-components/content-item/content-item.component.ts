@@ -19,4 +19,3 @@ export class ContentItemComponent {
   @Input({ required: true }) item!: ContentItemConfig;
 }
 
-// Made with Bob

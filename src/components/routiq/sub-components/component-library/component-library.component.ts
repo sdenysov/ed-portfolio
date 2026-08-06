@@ -43,4 +43,3 @@ export class ComponentLibraryComponent {
   };
 }
 
-// Made with Bob

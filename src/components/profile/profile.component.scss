@@ -15,9 +15,22 @@
 
   .profile-content {
     margin-top: 6.4rem;
-    display: flex;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
     gap: $spacing-base;
-    flex-wrap: wrap;
+    align-items: stretch;
+  }
+
+  .profile-content-item {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .profile-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 3.2rem;
   }
 
   .profile-info {
@@ -41,11 +54,7 @@
 
     .profile-content {
       margin-top: $spacing-base;
-    }
-
-    .profile-image, .profile-info {
-      width: 100%;
-      height: 100%;
+      grid-template-columns: 1fr;
     }
 
     .profile-info {
@@ -63,8 +72,13 @@
       padding: 0 $spacing-small;
     }
 
+    .profile-content {
+      margin-top: $spacing-base;
+      gap: $spacing-small;
+    }
+
     .profile-info {
-      min-height: unset;
+      min-height: 35.2rem;
       padding: 1.6rem;
       @include typography-base($font-weight-medium, 2rem, 3rem);
     }
@@ -91,13 +105,6 @@
   }
 }
 
-@media (min-width: $breakpoint-tablet) {
-  .profile {
-    .profile-content-item {
-      width: 48%;
-    }
-  }
-}
 
 @media (min-width: 1199.98px + 1) and (max-width: 1339.98px) {
   .profile {

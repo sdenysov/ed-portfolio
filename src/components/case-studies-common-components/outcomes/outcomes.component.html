@@ -18,7 +18,7 @@
       <ul class="outcomes-list">
         @for (outcome of outcomesConfig.outcomes; track outcome.title) {
           <li class="outcome-item">
-            <strong>{{ outcome.title }}</strong> – {{ outcome.description }}
+            <strong>{{ outcome.title }}</strong> @if (outcome.description) { – {{ outcome.description }} }
           </li>
         }
       </ul>

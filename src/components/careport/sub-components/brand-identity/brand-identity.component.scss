@@ -31,7 +31,7 @@
 
 .overview-image {
   width: 100%;
-  margin-top: $spacing-base;
+  margin-top: 6.4rem;
 
   @include tablet {
     margin-top: 6.4rem;
@@ -40,6 +40,10 @@
 
 .subsection-container {
   @include case-study-subsection-container;
+
+  &.colors-container {
+    margin-top: 6.4rem;
+  }
 
   ::ng-deep .section-header {
     @include mobile {

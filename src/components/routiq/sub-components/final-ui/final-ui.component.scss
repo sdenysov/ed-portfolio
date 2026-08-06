@@ -67,4 +67,6 @@
     }
 }
 
-// Made with Bob
+.subsection-image {
+  @include case-study-subsection-image;
+}

@@ -30,4 +30,3 @@ export class IdeationComponent {
   };
 }
 
-// Made with Bob

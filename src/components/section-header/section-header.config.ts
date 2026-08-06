@@ -49,7 +49,6 @@ export enum SECTION {
   TODAY_ROUTIQ = 'TODAY_ROUTIQ',
   ROUTINE_OVERVIEW_ROUTIQ = 'ROUTINE_OVERVIEW_ROUTIQ',
   CREATE_ROUTINE_FLOW_ROUTIQ = 'CREATE_ROUTINE_FLOW_ROUTIQ',
-  INTERACTIVE_PROTOTYPE_USABILITY_TESTING = 'INTERACTIVE_PROTOTYPE_USABILITY_TESTING',
   CAREPORT_RESEARCH_DISCOVERY = 'CAREPORT_RESEARCH_DISCOVERY',
   CAREPORT_COMPETITOR_ANALYSIS = 'CAREPORT_COMPETITOR_ANALYSIS',
   CAREPORT_VISUAL_AUDIT = 'CAREPORT_VISUAL_AUDIT',
@@ -162,7 +161,7 @@ export const SECTION_HEADER_CONFIG: Record<SECTION, SectionHeaderConfig> = {
     title: '08. Toast'
   },
   [SECTION.RESEARCH_DISCOVERY]: {
-    title: 'Research & Discovery'
+    title: 'Research & discovery'
   },
   [SECTION.COMPETITOR_ANALYSIS]: {
     title: '01. Competitor analysis'
@@ -230,11 +229,8 @@ export const SECTION_HEADER_CONFIG: Record<SECTION, SectionHeaderConfig> = {
   [SECTION.CREATE_ROUTINE_FLOW_ROUTIQ]: {
     title: '04. Create routine flow'
   },
-  [SECTION.INTERACTIVE_PROTOTYPE_USABILITY_TESTING]: {
-    title: 'Interactive prototype & usability testing'
-  },
   [SECTION.CAREPORT_RESEARCH_DISCOVERY]: {
-    title: 'Research & Discovery'
+    title: 'Research & discovery'
   },
   [SECTION.CAREPORT_COMPETITOR_ANALYSIS]: {
     title: '01. Competitor analysis'
@@ -243,7 +239,7 @@ export const SECTION_HEADER_CONFIG: Record<SECTION, SectionHeaderConfig> = {
     title: '02. Visual audit'
   },
   [SECTION.CAREPORT_BRAND_IDENTITY]: {
-    title: 'Brand identity & Design system'
+    title: 'Brand identity & design system'
   },
   [SECTION.CAREPORT_COLORS]: {
     title: '01. Colors'

@@ -15,7 +15,6 @@ import { BrandIdentityDesignSystemComponent } from './sub-components/brand-ident
 import { ComponentLibraryComponent } from './sub-components/component-library/component-library.component';
 import { IdeationComponent } from './sub-components/ideation/ideation.component';
 import { FinalUiComponent } from './sub-components/final-ui/final-ui.component';
-import { InteractivePrototypeUsabilityTestingComponent } from './sub-components/interactive-prototype-usability-testing/interactive-prototype-usability-testing.component';
 import { OutcomesComponent, OutcomesConfig } from '../case-studies-common-components/outcomes/outcomes.component';
 
 @Component({
@@ -33,7 +32,6 @@ import { OutcomesComponent, OutcomesConfig } from '../case-studies-common-compon
     ComponentLibraryComponent,
     IdeationComponent,
     FinalUiComponent,
-    InteractivePrototypeUsabilityTestingComponent,
     OutcomesComponent
 ],
   templateUrl: './routiq.component.html',
@@ -51,10 +49,10 @@ export class RoutiqComponent {
   };
 
   subtitleItems: ProjectCaseStudyHeaderItem[] = [
-    { text: '(Industry)', value: 'Productivity & Task management' },
-    { text: '(Product type)', value: 'Mobile App (iOS)' },
-    { text: '(Service)', value: 'Self-management & Daily workflow optimization' },
-    { text: '(Tools & AI)', value: 'Figma, ChatGPT & Claude, Stitch' },
+    { text: '(Industry)', value: 'Productivity & task management' },
+    { text: '(Product type)', value: 'Mobile app (iOS)' },
+    { text: '(Service)', value: 'Self-management & daily workflow optimization' },
+    { text: '(Tools & AI)', value: 'Figma, ChatGPT, Claude, Stitch' },
     { text: '(Year)', value: '2025' }
   ];
 
@@ -80,8 +78,8 @@ export class RoutiqComponent {
         description: 'through personalized next-step recommendations.'
       },
       {
-        title: 'Explored adaptive onboarding and workflow personalization concepts',
-        description: '.'
+        title: 'Explored adaptive onboarding and workflow personalization concepts.',
+        description: ''
       }
     ]
   };

@@ -41,6 +41,12 @@
   h2 {
     line-height: 7.4rem;
   }
+
+  @include mobile {
+    h2 {
+      line-height: 4.4rem;
+    }
+  }
 }
 
 .contact-form-title,
