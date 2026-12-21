@@ -19,7 +19,8 @@ import { ProjectId } from '../projects-grid/projects.config';
 export class WorksComponent {
   SECTION = SECTION;
 
-  projectId = ProjectId;
+  // Projects shown on the home page, in this order
+  featuredProjectIds = [ProjectId.PORTAL_CLINIC, ProjectId.PROJECT_MANAGEMENT];
 
   constructor(private router: Router) {}
 

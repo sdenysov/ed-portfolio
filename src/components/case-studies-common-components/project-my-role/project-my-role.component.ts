@@ -28,7 +28,7 @@ export class ProjectMyRoleComponent {
 
   readonly SECTION = SECTION;
 
-  private readonly configs: Record<ProjectId, ProjectMyRoleConfig> = {
+  private readonly configs: Partial<Record<ProjectId, ProjectMyRoleConfig>> = {
     [ProjectId.PROJECT_MANAGEMENT]: {
       roleDescription: 'I was responsible for leading the design side of the system initiative:',
       roles: [
@@ -112,6 +112,6 @@ export class ProjectMyRoleComponent {
   };
 
   get config(): ProjectMyRoleConfig {
-    return this.configs[this.projectId];
+    return this.configs[this.projectId] ?? { roleDescription: '', roles: [] };
   }
 }

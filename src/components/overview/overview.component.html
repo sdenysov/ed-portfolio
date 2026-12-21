@@ -1,24 +1,70 @@
 <section class="overview">
   <div class="container-fluid">
-    <div class="overview-content" appScrollAnimation>
-      <!-- Main Overview Text - Left Side -->
-      <div class="overview-text">
-        <h1 class="overview-title">
-          <span class="title-line">Design systems that scale.</span>
-          <span class="title-line">Interfaces your users love.</span>
-          <span class="title-line">Products that actually work.</span>
-        </h1>
+    <!-- Intro: greeting on the left, role & location on the right.
+         Text is split into letters for the reveal animation; the plain text
+         is kept in a visually-hidden span for screen readers. -->
+    <div class="overview-intro">
+      <h1 class="overview-title">
+        <span class="visually-hidden">{{ greeting }} {{ name }}</span>
+        <ng-container *ngTemplateOutlet="splitTextTpl; context: { $implicit: titleLines }"></ng-container>
+      </h1>
+      <p class="overview-role">
+        <span class="visually-hidden">{{ role }}. {{ location }}</span>
+        <ng-container *ngTemplateOutlet="splitTextTpl; context: { $implicit: roleLines }"></ng-container>
+      </p>
+    </div>
+
+    <div class="overview-body">
+      <!-- About -->
+      <div class="overview-about">
+        <div class="about-label">(About)</div>
+        @for (paragraph of aboutParagraphs; track paragraph) {
+          <p class="about-text">{{ paragraph }}</p>
+        }
       </div>
 
-      <!-- About Section - Right Side -->
-      <div class="about-section">
-        <div class="about-label">(About)</div>
-        <p class="about-text">
-          I design digital experiences that are both visually engaging and emotionally
-          meaningful. My focus is on crafting intuitive, user-friendly interfaces that
-          not only look good but also feel natural to use.
-        </p>
+      <!-- Profile photo -->
+      <div class="overview-photo">
+        <img [src]="profileImageUrl" [alt]="name" class="profile-image">
+      </div>
+
+      <!-- Specialities & socials -->
+      <div class="overview-details">
+        <ul class="specialities-list">
+          @for (item of specialities; track item.title) {
+            <li class="speciality-item">
+              <img [src]="item.icon" alt="" class="speciality-icon">
+              <span>{{ item.title }}</span>
+            </li>
+          }
+        </ul>
+
+        <ul class="socials-list">
+          @for (social of socials; track social.name) {
+            <li>
+              <a [href]="social.link" target="_blank" rel="noopener noreferrer" class="social-link">
+                <span
+                  class="social-icon"
+                  aria-hidden="true"
+                  [style.mask-image]="'url(' + social.icon + ')'"
+                  [style.-webkit-mask-image]="'url(' + social.icon + ')'"
+                ></span>
+                <span>{{ social.name }}</span>
+              </a>
+            </li>
+          }
+        </ul>
       </div>
     </div>
   </div>
 </section>
+
+<ng-template #splitTextTpl let-lines>
+  @for (line of lines; track $index) {
+    <span class="title-line" aria-hidden="true">
+      @for (word of line; track $index; let last = $last) {
+        <span class="word">@for (c of word; track $index) {<span class="char" [style.animation-delay.s]="c.delay">{{ c.char }}</span>}</span>@if (!last) { {{ ' ' }} }
+      }
+    </span>
+  }
+</ng-template>

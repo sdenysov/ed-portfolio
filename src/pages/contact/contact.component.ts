@@ -26,13 +26,8 @@ export class ContactComponent {
     items: [
       {
         icon: 'contact/e-mail.svg',
-        text: 'heyzhenyad@gmail.com',
+        text: 'yevheniia.dobrovolska@gmail.com',
         alt: 'Email icon'
-      },
-      {
-        icon: 'contact/phone.svg',
-        text: '+1 (825) 945 9390',
-        alt: 'Phone icon'
       },
       {
         icon: 'contact/location.svg',

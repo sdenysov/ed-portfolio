@@ -5,113 +5,143 @@
 // PROJECTS GRID
 // ========================================
 
+$card-padding: 3.2rem;
+$card-padding-mobile: 1.6rem;
+
 .projects-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, 67.2rem); // Fixed 672px width, wraps at 1500px
-  gap: $spacing-base; // 32px gap between project cards
-  justify-content: center; // Center cards when they wrap to single column
-
-  // For screens 1500px and above, stretch cards to full width
-  @media (min-width: 1500px) {
-    grid-template-columns: 1fr 1fr; // Two equal columns stretching to full width
-    justify-content: unset; // Remove centering for full-width stretching
-  }
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: $spacing-base; // 32px between cards
 }
+
+// ========================================
+// CARD
+// ========================================
 
 .project-card {
-  background: transparent;
-  width: 100%; // Stretch to full width of grid column
-  height: 57.8rem; // 578px
-  opacity: 1;
-  border-radius: 3.2rem; // 32px border radius
-  border: 0.1rem solid $main-color; // 1px border width with #331926 color
-  padding: 4rem 4rem 0 4rem; // Remove bottom padding, handled by footer
-  transition: $transition-normal;
+  display: flex;
+  flex-direction: column;
+  background: $main-color-050;
+  border: $border-width solid transparent;
+  border-radius: 4rem;
+  overflow: hidden;
   cursor: pointer;
-  @include card-layout;
-
-  // Ensure equal width above 1500px
-  @media (min-width: 1500px) {
-    width: 100%;
-    max-width: none;
-    min-width: 0;
-  }
+  transition: border-color $transition-fast;
 
   &:hover {
-    border-color: $main-color-020;
+    border-color: $main-color;
 
     .project-link {
-      background: $main-color;
+      opacity: 1;
+      transform: scale(1);
+    }
 
-      .arrow-icon {
-        transform: rotate(360deg);
-        filter: none;
-      }
+    .project-preview {
+      transform: scale(1.02);
     }
   }
 }
 
 // ========================================
-// PROJECT CONTENT
+// COVER
 // ========================================
+// Covers are 672×457 exports that already include the white frame, its
+// shadow and transparent margins, so they sit edge to edge in the card.
 
-.project-image {
-  @include full-width-extension(4rem);
-  flex: 1; // Take up remaining space
-  overflow: visible;
-  @include flex-center;
-  padding: 0 11.2rem; // 72px minimum + 40px (4rem) from extended width = 112px
-
-  &:hover {
-    .project-preview {
-      transform: scale(1.03);
-    }
-  }
+.project-cover {
+  aspect-ratio: 672 / 457;
+  min-height: 0; // don't let tall images stretch the cover box (flex item)
+  overflow: hidden;
 }
 
 .project-preview {
-  max-height: 44rem;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
   transition: transform 0.3s ease;
-  border-radius: 2.4rem;
 }
 
+// ========================================
+// INFO
+// ========================================
+
 .project-info {
-  @include full-width-extension(4rem);
+  flex: 1;
   display: flex;
-  justify-content: space-between;
-  align-items: center; // Center text vertically with arrow button
-  padding: 2.4rem; // 24px padding for footer
+  flex-direction: column;
+  // Pull the text up into the cover's transparent bottom margin
+  // (% of card width, so it scales with the cover).
+  margin-top: -3.6%;
+  padding: 0 $card-padding $card-padding;
 }
 
 .project-title {
-  @include typography-base($font-weight-medium, 3.2rem, $line-height-tight);
-  margin: 0;
-  flex: 1;
-  padding-right: $spacing-small;
+  @include typography-base($font-weight-medium, 3.2rem, 1.2);
 }
 
+.project-description {
+  @include typography-base($font-weight-regular, 1.6rem, 1.5);
+  margin-top: $spacing-small;
+}
+
+.project-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: $spacing-small;
+  margin-top: auto; // pin badges to the bottom so cards in a row line up
+  padding-top: 4rem;
+}
+
+.project-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.2rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.project-badge {
+  @include typography-base($font-weight-regular, 1.6rem, 1.2);
+  padding: 0.8rem 1.6rem;
+  border: $border-width solid $main-color;
+  border-radius: $border-radius-pill;
+  white-space: nowrap;
+}
+
+// Arrow appears on hover (always visible on touch devices, see below)
 .project-link {
-  @include arrow-button(transparent, $main-color, $main-color-050);
+  @include arrow-button($main-color, $bg-color, $main-color);
   flex-shrink: 0;
   cursor: pointer;
+  opacity: 0;
+  transform: scale(0.8);
+  transition: opacity $transition-fast, transform $transition-fast;
 
   .arrow-icon {
     width: 1.6rem;
     height: 1.6rem;
     object-fit: contain;
-    filter: brightness(0) saturate(100%) invert(18%) sepia(30%) saturate(1051%) hue-rotate(280deg) brightness(94%) contrast(94%);
     display: block;
     transition: transform 0.6s ease-in-out;
-    transform-origin: center center;
   }
 
-  &:hover {
-    background: $main-color;
+  &:hover .arrow-icon {
+    transform: rotate(360deg);
+  }
 
-    .arrow-icon {
-      transform: rotate(360deg) !important;
-      filter: none;
-    }
+  &:focus-visible {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@media (hover: none) {
+  .project-link {
+    opacity: 1;
+    transform: scale(1);
   }
 }
 
@@ -121,71 +151,47 @@
 
 @include tablet {
   .projects-grid {
-    grid-template-columns: 1fr; // Single column on tablet
-    gap: 2.4rem; // 24px gap for tablet
-    justify-content: center;
-  }
-
-  .project-card {
-    height: 48rem; // 480px height for tablet
-    padding: 2.4rem 2.4rem 0 2.4rem; // 24px padding for tablet
-  }
-
-  .project-image {
-    @include full-width-extension(2.4rem);
-    padding: 0 7.2rem; // Adjusted for tablet padding
-  }
-
-  .project-info {
-    @include full-width-extension(2.4rem);
-    padding: 2rem; // 20px padding for tablet footer
+    grid-template-columns: 1fr;
+    gap: 2.4rem;
   }
 
   .project-title {
-    @include typography-base($font-weight-medium, 2.8rem, $line-height-tight);
-  }
-
-  .project-preview {
-    max-height: 37rem;
+    @include typography-base($font-weight-medium, 2.8rem, 1.2);
   }
 }
 
 @include mobile {
-
   .projects-grid {
-    grid-template-columns: repeat(auto-fit, 34.3rem); // Fixed width columns for centering
-    gap: 2rem;
-    justify-content: center; // Center cards in mobile
+    gap: 1.6rem;
   }
 
   .project-card {
-    width: 34.3rem; // 343px
-    height: 29.5rem; // 295px
-    opacity: 1;
-    padding: 2.4rem 2.4rem 0 2.4rem; // Remove bottom padding, handled by footer
-    @include card-layout;
-  }
-
-  .project-image {
-    @include full-width-extension(2.4rem);
-    flex: 1; // Take up remaining space
-    padding: 0 4.8rem; // 48px padding for mobile (reduced from 96px)
-  }
-
-  .project-preview {
-    max-width: 29.6rem; // Maximum width 296px
-    max-height: 16.5rem; // Maximum height 165px
-    width: auto;
-    height: auto;
-    object-fit: contain; // Maintain aspect ratio while fitting within container
+    border-radius: 2.4rem;
   }
 
   .project-info {
-    @include full-width-extension(2.4rem);
-    padding: 2.4rem; // 24px padding for footer
+    padding: 0 $card-padding-mobile $card-padding-mobile;
   }
 
   .project-title {
-    @include typography-base($font-weight-medium, 2rem, 2.4rem);
+    @include typography-base($font-weight-medium, 2rem, 1.2);
+  }
+
+  .project-description {
+    @include typography-base($font-weight-regular, 1.4rem, 1.5);
+    margin-top: $spacing-xs;
+  }
+
+  .project-footer {
+    padding-top: 2.4rem;
+  }
+
+  .project-badges {
+    gap: $spacing-xs;
+  }
+
+  .project-badge {
+    @include typography-base($font-weight-regular, 1.2rem, 1.2);
+    padding: 0.6rem 1.2rem;
   }
 }

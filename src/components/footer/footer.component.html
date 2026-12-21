@@ -9,7 +9,7 @@
               @for (social of socials; track social.name) {
                 <li>
                   <a [href]="social.link" target="_blank" rel="noopener noreferrer">
-                    <img [src]="'images/footer/' + social.icon" [alt]="social.name + ' icon'" class="footer-social-icon" />
+                    <img [src]="social.icon" [alt]="social.name + ' icon'" class="footer-social-icon" />
                     <span>{{ social.name }}</span>
                   </a>
                 </li>

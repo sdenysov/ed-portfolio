@@ -57,18 +57,6 @@ export class ExpertiseComponent {
       img: 'images/expertise/research.svg'
     },
     {
-      id: 'brand-design',
-      title: 'Visual & brand design',
-      description: "Your product's visual identity shapes how users feel the moment they land on it. I help businesses build a cohesive visual language — from color palette to UI style that feels consistent everywhere it shows up.",
-      descriptionPoints:  [
-        'Brand identity & visual direction',
-        'Color, typography & iconography systems',
-        'UI style guides',
-        'Marketing and product visual consistency'
-      ],
-      img: 'images/expertise/brand-design.png'
-    },
-    {
       id: 'design-audit',
       title: 'Design & UX audit',
       description: "Already have a product or website but something isn't working? I review your existing experience through the lens of usability, accessibility, and conversion — and give you a clear, prioritized list of what to fix and why.",

@@ -6,71 +6,215 @@
 // ========================================
 
 .overview {
-  min-height: 100vh;
-  @include flex-center;
-  align-items: flex-start;
-  padding-top: 28.1rem; // 281px desktop spacing
+  padding: 6.4rem 0 25rem; // 250px to the Works section header on desktop
 
   .container-fluid {
-    width: 100%;
-    padding: 0 $spacing-base; // 32px left/right padding to match header
+    padding: 0 $spacing-base; // 32px left/right to match header
   }
 }
 
-.overview-content {
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+// ========================================
+// INTRO (TITLE + ROLE)
+// ========================================
+
+.overview-intro {
   display: flex;
   flex-wrap: wrap;
-  gap: 1.6rem;
-  justify-content: space-between; // Left column sticks left, right column sticks right
+  justify-content: space-between;
   align-items: flex-start;
-  width: 100%;
+  gap: $spacing-base;
 }
 
-// ========================================
-// OVERVIEW TEXT (LEFT SIDE)
-// ========================================
-
-.overview-text {
-  flex: 0 1 auto; // Don't grow, can shrink, auto size
-  max-width: 80rem; // Maximum width for readability
-  min-width: 60rem; // Minimum width before wrapping
-}
-
-.overview-title {
-  @include typography-base($font-weight-medium, 6.4rem, 9rem);
-  margin: 0;
+.overview-title,
+.overview-role {
+  @include typography-base($font-weight-medium, 6.4rem, 1.35);
 
   .title-line {
     display: block;
-    margin-bottom: 0.8rem;
-
-    &:last-child {
-      margin-bottom: 0;
-    }
   }
 }
 
+.overview-role {
+  text-align: right;
+  margin-left: auto;
+}
+
 // ========================================
-// ABOUT SECTION (RIGHT SIDE)
+// BODY (ABOUT / PHOTO / DETAILS)
 // ========================================
 
-.about-section {
-  flex: 0 0 auto;
-  max-width: 53rem;
-  min-width: 30rem; // Minimum width before wrapping
-  align-self: flex-start;
-  margin-top: 2rem;
+.overview-body {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  grid-template-areas: 'about photo details';
+  align-items: center;
+  column-gap: $spacing-base;
+  row-gap: 4rem;
+  margin-top: 12.8rem;
+}
+
+.overview-about {
+  grid-area: about;
+  justify-self: start;
+  max-width: 41rem;
 }
 
 .about-label {
   @include typography-base($font-weight-regular, 1.6rem);
-  margin-bottom: 2.4rem;
-  opacity: 0.7;
+  margin-bottom: $spacing-small;
 }
 
 .about-text {
-  @include typography-base($font-weight-medium, 2.4rem, 3.8rem);
-  margin: 0;
+  @include typography-base($font-weight-regular, 1.8rem, 3.1rem);
+
+  & + & {
+    margin-top: $spacing-xs;
+  }
+}
+
+.overview-photo {
+  grid-area: photo;
+  // 446px at a 1440px viewport, scaling down with the screen
+  width: min(44.6rem, 31vw);
+}
+
+.profile-image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 3.2rem;
+}
+
+.overview-details {
+  grid-area: details;
+  justify-self: end;
+  display: flex;
+  flex-direction: column;
+  gap: 6.4rem;
+}
+
+.specialities-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.6rem;
+}
+
+.speciality-item {
+  display: flex;
+  align-items: center;
+  gap: $spacing-small;
+  @include typography-base($font-weight-regular, 1.8rem, 2.4rem);
+}
+
+.speciality-icon {
+  width: 2.4rem;
+  height: 2.4rem;
+  object-fit: contain;
+}
+
+.socials-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $spacing-small;
+}
+
+.social-link {
+  display: flex;
+  align-items: center;
+  gap: $spacing-xs;
+  color: $text-color-primary;
+  text-decoration: none;
+  @include typography-base($font-weight-regular, 1.6rem, 2rem);
+
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
+// Footer icons are white (made for the dark footer), so tint them
+// with the main color via a mask instead of using the image directly.
+.social-icon {
+  width: 2rem;
+  height: 2rem;
+  flex-shrink: 0;
+  background-color: $main-color;
+  mask-size: contain;
+  mask-repeat: no-repeat;
+  mask-position: center;
+  -webkit-mask-size: contain;
+  -webkit-mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+}
+
+// ========================================
+// INTRO ANIMATION (on load)
+// ========================================
+// Timeline: photo scales in (0s) → about slides in from the left (0.4s)
+// → details slide in from the right (0.8s) → title letters reveal from
+// the edges inwards (1s+, per-letter delays set in the component).
+
+$intro-ease: cubic-bezier(0.22, 1, 0.36, 1);
+
+@keyframes overview-scale-in {
+  from { transform: scale(0); }
+  to { transform: scale(1); }
+}
+
+@keyframes overview-slide-in-left {
+  from { opacity: 0; transform: translateX(-10rem); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes overview-slide-in-right {
+  from { opacity: 0; transform: translateX(10rem); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes overview-char-in {
+  from { opacity: 0; transform: scale(0.7); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+.overview {
+  overflow-x: clip; // keep the slide-ins from causing a horizontal scrollbar
+}
+
+.overview-photo {
+  animation: overview-scale-in 1.2s $intro-ease both;
+}
+
+.overview-about {
+  animation: overview-slide-in-left 1s $intro-ease 0.4s both;
+}
+
+.overview-details {
+  animation: overview-slide-in-right 1s $intro-ease 0.8s both;
+}
+
+.word {
+  display: inline-block;
+  white-space: nowrap;
+}
+
+.char {
+  display: inline-block;
+  animation: overview-char-in 0.8s $intro-ease both; // delay comes from the template
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .overview-photo,
+  .overview-about,
+  .overview-details,
+  .char {
+    animation: none;
+  }
 }
 
 // ========================================
@@ -79,80 +223,129 @@
 
 @include tablet {
   .overview {
-    padding-top: 12.8rem; // 128px tablet spacing
+    padding: 4.8rem 0 9.6rem;
 
     .container-fluid {
-      padding: 0 2.4rem; // 24px padding for tablet (match header)
+      padding: 0 2.4rem; // 24px to match header
     }
   }
 
-  .overview-content {
+  .overview-intro {
     flex-direction: column;
-    gap: 3.2rem;
-    text-align: left;
-    justify-content: flex-start; // Reset justify for stacked layout
+    gap: 1.6rem;
   }
 
-  .overview-text {
-    min-width: unset;
-    max-width: unset;
+  .overview-title,
+  .overview-role {
+    @include typography-base($font-weight-medium, 4rem, 1.2);
   }
 
-  .about-section {
-    min-width: unset;
-    max-width: 60rem;
-    margin-top: 0;
+  .overview-role {
+    align-self: flex-end;
   }
 
-  .overview-title {
-    @include typography-base($font-weight-medium, 4.8rem, 6.8rem);
+  .overview-body {
+    grid-template-columns: auto 1fr;
+    grid-template-areas:
+      'about about'
+      'photo details';
+    row-gap: 4rem;
+    margin-top: 4rem;
+  }
+
+  .overview-about {
+    max-width: 33rem;
+  }
+
+  .about-label {
+    @include typography-base($font-weight-regular, 1.4rem);
+    margin-bottom: 1.2rem;
   }
 
   .about-text {
-    @include typography-base($font-weight-medium, 2.4rem, 3.8rem);
+    @include typography-base($font-weight-regular, 1.6rem, 2.8rem);
+  }
+
+  .overview-photo {
+    // 379px at a 768px viewport, capped at 379px on wider tablets
+    width: min(37.9rem, 49.35vw);
+  }
+
+  .overview-details {
+    gap: 4.8rem;
+  }
+
+  .specialities-list {
+    gap: 1.2rem;
+  }
+
+  .speciality-item {
+    @include typography-base($font-weight-regular, 1.6rem, 2.4rem);
+  }
+
+  .social-link {
+    @include typography-base($font-weight-regular, 1.4rem, 2rem);
   }
 }
 
 @include mobile {
   .overview {
-    padding: 7.6rem 0 7.2rem;
-    min-height: auto;
+    padding: 2.4rem 0 6.4rem;
 
     .container-fluid {
-      padding: 0 1.2rem; // 12px padding for mobile (match header)
+      padding: 0 $spacing-small; // 16px to match header
     }
   }
 
-  .overview-content {
-    flex-direction: column;
-    gap: 4rem;
-    justify-content: flex-start; // Reset justify for stacked layout
+  .overview-intro {
+    gap: 1.2rem;
   }
 
-  .overview-text {
-    min-width: unset;
-    max-width: unset;
+  .overview-title,
+  .overview-role {
+    @include typography-base($font-weight-medium, 2.8rem, 1.4);
   }
 
-  .about-section {
-    min-width: unset;
+  .overview-body {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      'about'
+      'photo'
+      'details';
+    row-gap: 0; // spacing comes from the photo's margins below
+    margin-top: 3.2rem;
+  }
+
+  .overview-about {
     max-width: 100%;
   }
 
-  .overview-title {
-    @include typography-base($font-weight-medium, 4rem, 5.5rem);
-
-    .title-line {
-      margin-bottom: 0.4rem;
-    }
-  }
-
   .about-label {
-    @include typography-base($font-weight-regular, 1.4rem);
-    margin-bottom: 1.6rem;
+    margin-bottom: 0.8rem;
   }
 
   .about-text {
-    @include typography-base($font-weight-medium, 2rem, 3.2rem);
+    @include typography-base($font-weight-regular, 1.5rem, 2.6rem);
+  }
+
+  .overview-photo {
+    // fills the column (343px on a 375px screen), never wider than 343px, centred
+    width: 100%;
+    max-width: 34.3rem;
+    justify-self: center;
+    margin: 2.4rem 0 3.2rem; // 24px above, 32px below
+  }
+
+  .profile-image {
+    border-radius: 2.4rem;
+  }
+
+  .overview-details {
+    justify-self: stretch;
+    gap: 2.4rem;
+  }
+
+  .specialities-list {
+    gap: 1.6rem;
   }
 }

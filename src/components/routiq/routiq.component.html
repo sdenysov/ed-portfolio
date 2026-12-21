@@ -5,7 +5,9 @@
     [subtitleItems]="subtitleItems">
   </app-project-case-study-header>
 
-  <img [src]="overviewImageSrc" alt="" class="overview-image img-fluid" />
+  <div class="overview-cover">
+    <img [src]="overviewImageSrc" alt="Routiq app on an iPhone" class="overview-image" />
+  </div>
 
   <app-project-problems [projectId]="currentProjectId"></app-project-problems>
 

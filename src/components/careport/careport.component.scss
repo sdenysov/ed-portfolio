@@ -8,12 +8,28 @@
 .careport {
 }
 
-.overview-image {
-  width: 100%;
+.overview-cover {
+  // White frame around the cover (the image itself has rounded corners)
+  background: #fff;
+  border-radius: 3.2rem;
+  padding: 1.6rem;
 
   @include tablet {
     margin-top: $spacing-base;
+    border-radius: 2.4rem;
+    padding: 1.2rem;
   }
+
+  @include mobile {
+    border-radius: 1.6rem;
+    padding: 0.8rem;
+  }
+}
+
+.overview-image {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
 // ========================================

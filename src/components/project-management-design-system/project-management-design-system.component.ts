@@ -46,5 +46,5 @@ export class ProjectManagementDesignSystemComponent {
     { text: '(Tools & AI)', value: 'Figma, ChatGPT, Claude' },
     { text: '(Year)', value: '2025' }
   ]
-  overviewImageSrc: string = 'images/project-management-design-system/project-management-overview.webp'
+  overviewImageSrc: string = 'images/project-management-design-system/project-management-cover.png'
 }

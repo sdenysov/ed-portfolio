@@ -31,7 +31,7 @@ export class ProjectProblemsComponent {
   SECTION = SECTION;
   ProjectId = ProjectId;
 
-  private readonly problemsConfig: Record<ProjectId, ProblemsConfig> = {
+  private readonly problemsConfig: Partial<Record<ProjectId, ProblemsConfig>> = {
     [ProjectId.PROJECT_MANAGEMENT]: {
       intro: 'Before the design system initiative, our product faced several challenges:',
       problems: [
@@ -79,6 +79,6 @@ export class ProjectProblemsComponent {
   };
 
   get config(): ProblemsConfig {
-    return this.problemsConfig[this.projectId];
+    return this.problemsConfig[this.projectId] ?? {};
   }
 }

@@ -51,7 +51,7 @@ export class CareportComponent {
     { text: '(Link to website)', value: 'https://portallandingsite.netlify.app', href: 'https://portallandingsite.netlify.app' }
   ];
 
-  overviewImageSrc = 'images/care-port/careport-section.webp';
+  overviewImageSrc = 'images/care-port/careport-cover.png';
 
   outcomesConfig: OutcomesConfig = {
     title: '"Your health, finally in your hands."',

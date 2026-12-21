@@ -1,23 +1,10 @@
-<header class="app-header" [class.non-home-page]="!isHomePage || isMenuOpen || isScrolled">
+<header class="app-header">
   <div class="container-fluid">
     <div class="row align-items-center">
-      <!-- Profile Image - Left Side -->
-      <div class="col-auto">
-        <div class="profile-image-wrapper" (click)="navigateToHome()" >
-          <img
-            [src]="profileImageUrl"
-            alt="Zhenya Dobrovolska Profile"
-            class="profile-image"
-            [class.small-profile]="!isHomePage || isMenuOpen || isScrolled"
-          >
-        </div>
-      </div>
-
-      <!-- Name and Greeting - Center -->
+      <!-- Name - Left Side -->
       <div class="col">
-        <div class="name-section">
+        <div class="name-section" (click)="navigateToHome()">
           <h1 class="header-name">{{ name }}</h1>
-          <p class="header-greeting" [class.hidden]="!isHomePage || isMenuOpen || isScrolled">{{ greeting }}</p>
         </div>
       </div>
 

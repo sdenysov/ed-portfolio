@@ -14,7 +14,7 @@
   position: sticky;
   top: 0;
   z-index: 1002; // Increased to stay above fullscreen menu
-  padding: $spacing-base;
+  padding: $spacing-small $spacing-base; // 16px top/bottom, 32px left/right
   border-bottom: $border-width solid $main-color;
 
   .col-auto {
@@ -27,36 +27,15 @@
   display: none !important;
 }
 
-.profile-image-wrapper {
-  position: relative;
-  display: inline-block;
-  cursor: pointer;
-}
-
-.profile-image {
-  width: 9.6rem;
-  height: 9.6rem;
-  border-radius: 2.4rem;
-  border: 0.2rem solid #f8f9fa;
-  object-fit: cover;
-}
-
 .name-section {
   @include flex-center;
   justify-content: unset;
   text-align: left;
-  margin-left: $spacing-small;
-  min-height: 7.8rem;
+  cursor: pointer;
 }
 
 .header-name {
-  @include typography-base($font-weight-medium, 6.4rem);
-}
-
-.header-greeting {
-  align-self: flex-start;
-  @include typography-base($font-weight-regular, 2.4rem);
-  margin-top: $spacing-xxs;
+  @include typography-base($font-weight-medium, 4rem);
 }
 
 .menu-toggle {
@@ -306,26 +285,11 @@
 // Header responsive adjustments
 @include tablet {
   .app-header {
-    padding: 2.4rem;
+    padding: $spacing-small 2.4rem; // 16px top/bottom, 24px left/right
   }
 
   .header-name {
     @include typography-base($font-weight-medium, 3.2rem);
-  }
-
-  .header-greeting {
-    @include typography-base($font-weight-regular, 1.6rem);
-  }
-
-  .profile-image {
-    width: 8rem; // 80px
-    height: 8rem; // 80px
-    border-radius: 1.6rem; // 16px
-  }
-
-  .name-section {
-    margin-left: 2.45rem;
-    min-height: 3.9rem;
   }
 
   .menu-toggle {
@@ -345,26 +309,15 @@
 
 @include mobile {
   .app-header {
-    padding: 1.2rem;
+    padding: $spacing-small; // 16px all sides
   }
 
   .header-name {
     @include typography-base($font-weight-medium, 2.4rem); // 24px font-size
   }
 
-  .header-greeting {
-    @include typography-base($font-weight-regular, 1.2rem); // 12px font-size
-    align-self: flex-end; // Align greeting to the end (right side) on mobile
-  }
-
-  .profile-image {
-    display: none; // Hide profile image on mobile
-  }
-
   .name-section {
-    flex-direction: column-reverse; // Reverse order: greeting first, name second
     width: fit-content; // Width to fit content
-    margin-left: 0; // Remove left margin since no profile image
   }
 
   .menu-toggle {
@@ -383,43 +336,5 @@
     border-top: 0.1rem solid $main-color; // 1px border-width
     opacity: 1; // Fully opaque
     transform: rotate(0deg); // 0 degree angle (horizontal)
-  }
-}
-// ========================================
-// CONDITIONAL STYLES FOR NON-HOME PAGES
-// ========================================
-// When not on home page, hide greeting and resize profile image
-.app-header.non-home-page {
-  padding-top: $spacing-small; // 1.6rem
-  padding-bottom: $spacing-small; // 1.6rem
-
-  .name-section {
-    min-height: unset;
-  }
-
-  .profile-image {
-    width: 4rem;
-    height: 4rem;
-    border-radius: 0.8rem;
-  }
-
-  .header-greeting {
-    display: none;
-  }
-
-  .header-name {
-    font-size: 4rem;
-  }
-
-  @include tablet {
-    .header-name {
-      @include typography-base($font-weight-medium, 3.2rem);
-    }
-  }
-
-  @include mobile {
-    .header-name {
-      @include typography-base($font-weight-medium, 2.4rem); // 24px font-size
-    }
   }
 }

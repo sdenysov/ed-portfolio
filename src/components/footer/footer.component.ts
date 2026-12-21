@@ -5,6 +5,7 @@ import {SECTION} from "../section-header/section-header.config";
 import { RouterModule, Router } from '@angular/router';
 import { PAGES_CONFIG } from '../../app/app.routes';
 import {PAGES} from "../../models/pages";
+import { SOCIALS } from "../../models/socials";
 
 @Component({
   selector: 'app-footer',
@@ -24,23 +25,7 @@ export class FooterComponent {
     rights: '© All rights reserved'
   }
 
-  socials = [
-    {
-      name: 'LinkedIn',
-      icon: 'linkedin.png',
-      link: 'https://www.linkedin.com/in/yevheniia-dobrovolska-02b6a91b0/'
-    },
-    {
-      name: 'Behance',
-      icon: 'behance.png',
-      link: 'https://www.behance.net/ydobrovolska'
-    },
-    {
-      name: 'Dribbble',
-      icon: 'dribbble.png',
-      link: 'https://dribbble.com/ZhenyaD'
-    }
-  ];
+  socials = SOCIALS;
 
   pages = PAGES_CONFIG.filter(page => page.route !== '/' + PAGES.HOME && page.route !== '/');
 

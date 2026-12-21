@@ -27,7 +27,7 @@ export class ProjectGoalsComponent {
   SECTION = SECTION;
   ProjectId = ProjectId;
 
-  private readonly goalsConfig: Record<ProjectId, GoalsConfig> = {
+  private readonly goalsConfig: Partial<Record<ProjectId, GoalsConfig>> = {
     [ProjectId.PROJECT_MANAGEMENT]: {
       goals: [
         {
@@ -60,6 +60,6 @@ export class ProjectGoalsComponent {
   };
 
   get config(): GoalsConfig {
-    return this.goalsConfig[this.projectId];
+    return this.goalsConfig[this.projectId] ?? {};
   }
 }
