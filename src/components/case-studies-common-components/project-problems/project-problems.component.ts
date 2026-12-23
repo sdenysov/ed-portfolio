@@ -32,6 +32,36 @@ export class ProjectProblemsComponent {
   ProjectId = ProjectId;
 
   private readonly problemsConfig: Partial<Record<ProjectId, ProblemsConfig>> = {
+    [ProjectId.PORTAL_CLINIC]: {
+      intro: 'When a doctor cancels a full day, the clinic faces several problems at once:',
+      problems: [
+        {
+          title: 'Too many tools',
+          description:
+            'coordinators switch between the calendar, patient records and the SMS or phone system. Context gets lost and mistakes happen.'
+        },
+        {
+          title: 'No sense of priority',
+          description:
+            'patients are moved in list order, by time. An urgent follow-up at 16:00 waits behind a routine check at 8:00.'
+        },
+        {
+          title: 'Hidden capacity',
+          description:
+            'there is no single view of which doctors have free slots and the right specialty, so finding a new time is slow guesswork.'
+        },
+        {
+          title: 'Late or missed messages',
+          description:
+            'some patients never get the update and arrive at the clinic, which fills the waiting room and frustrates both patients and staff.'
+        },
+        {
+          title: 'No record',
+          description:
+            'nobody can see who was contacted, who confirmed and what was changed. Managers can\'t learn from the day.'
+        }
+      ]
+    },
     [ProjectId.PROJECT_MANAGEMENT]: {
       intro: 'Before the design system initiative, our product faced several challenges:',
       problems: [

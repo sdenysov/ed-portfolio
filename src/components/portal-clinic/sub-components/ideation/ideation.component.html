@@ -1,0 +1,31 @@
+<section class="ideation">
+  <app-section-header [section]="SECTION.PORTAL_CLINIC_IDEATION_USER_FLOW">
+    <p slot="subtitle" class="intro-text header-subtitle">{{ introText }}</p>
+  </app-section-header>
+
+  <!-- 01. Ideation -->
+  <div class="subsection-container">
+    <app-section-header [section]="SECTION.PORTAL_CLINIC_IDEATION">
+      <p slot="subtitle" class="header-subtitle">{{ ideation.subtitle }}</p>
+    </app-section-header>
+  </div>
+
+  <!-- 02. Rescheduling flow -->
+  <div class="subsection-container">
+    <app-section-header [section]="SECTION.PORTAL_CLINIC_RESCHEDULING_FLOW">
+      <div slot="subtitle" class="header-subtitle subtitle-paragraphs">
+        <p>{{ reschedulingFlow.paragraph1 }}</p>
+        <p>{{ reschedulingFlow.paragraph2 }}</p>
+      </div>
+    </app-section-header>
+    <img [src]="reschedulingFlow.imageSrc" alt="Rescheduling flow diagram" class="img-fluid subsection-image" />
+  </div>
+
+  <!-- 03. Matching logic -->
+  <div class="subsection-container">
+    <app-section-header [section]="SECTION.PORTAL_CLINIC_MATCHING_LOGIC">
+      <p slot="subtitle" class="header-subtitle">{{ matchingLogic.subtitle }}</p>
+    </app-section-header>
+    <img [src]="matchingLogic.imageSrc" alt="Matching logic confidence groups" class="img-fluid subsection-image" />
+  </div>
+</section>

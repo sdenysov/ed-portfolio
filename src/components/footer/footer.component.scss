@@ -67,6 +67,8 @@ $footer-gradient-end: #331D19;
   margin: 0;
 
   a {
+    display: inline-flex;
+    align-items: center;
     color: $text-color-secondary;
     text-decoration: none;
     transition: text-decoration 0.2s;
@@ -78,6 +80,10 @@ $footer-gradient-end: #331D19;
 
     .footer-social-icon {
       margin-right: $spacing-xs;
+    }
+
+    span {
+      line-height: 1;
     }
   }
 }

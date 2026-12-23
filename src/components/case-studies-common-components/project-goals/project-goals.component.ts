@@ -28,6 +28,25 @@ export class ProjectGoalsComponent {
   ProjectId = ProjectId;
 
   private readonly goalsConfig: Partial<Record<ProjectId, GoalsConfig>> = {
+    [ProjectId.PORTAL_CLINIC]: {
+      goals: [
+        {
+          description: 'Resolve a full-day cancellation in under 15 minutes, in one tool instead of three.'
+        },
+        {
+          description: 'Put urgent patients first with clear, explainable priority rules.'
+        },
+        {
+          description: 'Let the system suggest, and the coordinator decide – automate the easy matches, keep humans in control of the hard ones.'
+        },
+        {
+          description: 'Make sure every patient knows before they leave home, on the channel they prefer.'
+        },
+        {
+          description: 'Keep a full record of every change for the clinic manager.'
+        }
+      ]
+    },
     [ProjectId.PROJECT_MANAGEMENT]: {
       goals: [
         {

@@ -19,12 +19,12 @@ export class ComponentsComponent {
   configAlerts = {
     subtitle: "Alerts are used to communicate important information that requires the user's attention. They help users understand the status of an action, a potential issue, or a system update.",
     description: "Our system includes four types of alerts — negative, warning, positive, and neutral — each designed for a specific context.",
-    contentImgSrc: 'images/project-management-design-system/components-section/alerts-image.webp'
+    contentImgSrc: 'images/project-management-design-system/components-section/alerts-image.png'
   };
 
   configAvatar = {
     subtitle: "We use avatars to visually represent a user, team, or organization within the product interface. They help users quickly identify people or groups through images, icons, or initials when a photo is not available. Avatars are typically displayed in lists, profile headers, comments, or activity feeds.",
-    contentImgSrc: 'images/project-management-design-system/components-section/avatar-image.webp'
+    contentImgSrc: 'images/project-management-design-system/components-section/avatar-image.png'
   };
 
   configButton = {
@@ -34,22 +34,22 @@ export class ComponentsComponent {
       {
         name: 'Primary button',
         itemTitle: 'Used for the main action on a page or within a form.',
-        images: [ 'images/project-management-design-system/components-section/button/primary-button.webp',]
+        images: [ 'images/project-management-design-system/components-section/button/primary-button.png',]
       },
       {
         name: 'Secondary button',
         itemTitle: 'Used for supporting actions that are not the main focus.',
-        images: [ 'images/project-management-design-system/components-section/button/secondary-button.webp',]
+        images: [ 'images/project-management-design-system/components-section/button/secondary-button.png',]
       },
       {
         name: 'Link button',
         itemTitle: 'Used for navigation or low-emphasis actions that take the user to another page or section.',
-        images: [ 'images/project-management-design-system/components-section/button/link-button.webp',]
+        images: [ 'images/project-management-design-system/components-section/button/link-button.png',]
       },
       {
         name: 'Destructive button',
         itemTitle: 'Used for actions that remove data or cannot be undone. Highlighted in red to draw attention and prompt confirmation.',
-        images: [ 'images/project-management-design-system/components-section/button/destructive-button.webp',]
+        images: [ 'images/project-management-design-system/components-section/button/destructive-button.png',]
       },
     ]
   };
@@ -60,17 +60,17 @@ export class ComponentsComponent {
       {
         name: 'Checkbox',
         itemTitle: 'Used for selecting one or multiple options from a list. Includes an optional description to provide additional context.',
-        images: [ 'images/project-management-design-system/components-section/controls/checkbox.webp',]
+        images: [ 'images/project-management-design-system/components-section/controls/checkbox.png',]
       },
       {
         name: 'Radio button',
         itemTitle: 'Used for selecting a single option from a set of choices. Includes clear labels and descriptions to ensure clarity.',
-        images: [ 'images/project-management-design-system/components-section/controls/radio-button.webp',]
+        images: [ 'images/project-management-design-system/components-section/controls/radio-button.png',]
       },
       {
         name: 'Toggle',
         itemTitle: 'Used to switch settings or features on and off. Provides immediate visual feedback of the current state.',
-        images: [ 'images/project-management-design-system/components-section/controls/toggle.webp',]
+        images: [ 'images/project-management-design-system/components-section/controls/toggle.png',]
       },
     ]
   };
@@ -78,12 +78,12 @@ export class ComponentsComponent {
   configInput = {
     subtitle: 'Inputs are used to enter and edit information such as text, numbers, or passwords. They are essential for data collection and form interactions across the product. Consistent padding, label alignment, and helper text maintain visual harmony and usability across all forms.',
     description: "Our system includes four types of alerts — default, hover, focus, error and disabled — each designed for a specific context.",
-    contentImgSrc: 'images/project-management-design-system/components-section/input-image.webp'
+    contentImgSrc: 'images/project-management-design-system/components-section/input-image.png'
   };
 
   configModal = {
     subtitle: 'Modals are used for tasks that need explicit acknowledgment — such as confirmations, warnings, or forms — without navigating away from the current context.',
-    contentImgSrc: 'images/project-management-design-system/components-section/modal-image.webp'
+    contentImgSrc: 'images/project-management-design-system/components-section/modal-image.png'
   };
 
   configTable = {
@@ -92,21 +92,21 @@ export class ComponentsComponent {
     tableItems: [
       {
         name: 'Table head',
-        images: [ 'images/project-management-design-system/components-section/table/table-head.webp',]
+        images: [ 'images/project-management-design-system/components-section/table/table-head.png',]
       },
       {
         name: 'Table cell',
-        images: [ 'images/project-management-design-system/components-section/table/table-cell.webp',]
+        images: [ 'images/project-management-design-system/components-section/table/table-cell.png',]
       },
       {
         name: 'Table',
-        images: [ 'images/project-management-design-system/components-section/table/table.webp',]
+        images: [ 'images/project-management-design-system/components-section/table/table.png',]
       }
     ]
   };
 
   configToast = {
     subtitle: 'Toasts are used for tasks that need explicit acknowledgment — such as confirmations, warnings, or forms — without navigating away from the current context.',
-    contentImgSrc: 'images/project-management-design-system/components-section/toasts-image.webp'
+    contentImgSrc: 'images/project-management-design-system/components-section/toasts-image.png'
   };
 }

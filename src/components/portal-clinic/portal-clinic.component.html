@@ -1,0 +1,27 @@
+<section class="portal-clinic">
+  <app-project-case-study-header
+    [projectTitle]="projectTitle"
+    [overviewItem]="overviewSubtitleItem"
+    [subtitleItems]="subtitleItems">
+  </app-project-case-study-header>
+
+  <div class="overview-cover">
+    <img [src]="overviewImageSrc" alt="Portál Clinic – bulk scheduling flow hero cover" class="overview-image" />
+  </div>
+
+  <app-project-problems [projectId]="currentProjectId"></app-project-problems>
+
+  <app-project-goals [projectId]="currentProjectId"></app-project-goals>
+
+  <app-project-my-role [projectId]="currentProjectId"></app-project-my-role>
+
+  <app-portal-clinic-research-discovery></app-portal-clinic-research-discovery>
+
+  <app-portal-clinic-ideation></app-portal-clinic-ideation>
+
+  <app-portal-clinic-final-ui></app-portal-clinic-final-ui>
+
+  <app-outcomes [outcomesConfig]="outcomesConfig"></app-outcomes>
+
+  <app-explore-more [currentProjectId]="currentProjectId"></app-explore-more>
+</section>

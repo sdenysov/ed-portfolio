@@ -39,7 +39,7 @@ export class ContactComponent {
 
   workHoursContent = {
     title: 'Work Hours',
-    days: 'Monday — Friday',
-    hours: '8AM — 5PM'
+    days: 'Monday - Friday',
+    hours: '8AM - 5PM'
   };
 }

@@ -5,7 +5,7 @@
         <p class="problems-intro">{{ config.intro }}</p>
       }
 
-      @if (projectId === ProjectId.PROJECT_MANAGEMENT && config.problems) {
+      @if (config.problems) {
         <ul class="problems-list">
           @for (problem of config.problems; track problem.title) {
             <li class="problem-item">
@@ -13,7 +13,7 @@
             </li>
           }
         </ul>
-      } @else if ((projectId === ProjectId.ROUTIQ || projectId === ProjectId.CAREPORT) && config.paragraphs) {
+      } @else if (config.paragraphs) {
         <div class="problems-copy">
           @for (paragraph of config.paragraphs; track paragraph) {
             <p class="problem-paragraph">

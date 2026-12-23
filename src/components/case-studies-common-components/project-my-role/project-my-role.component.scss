@@ -93,6 +93,10 @@
   @include typography-base($font-weight-regular, 1.8rem, 150%);
   color: $main-color;
 
+  @media (min-width: 1200px) {
+    max-width: 100%;
+  }
+
   strong {
     font-weight: $font-weight-medium;
   }

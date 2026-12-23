@@ -9,11 +9,14 @@ interface OutcomeItem {
 }
 
 export interface OutcomesConfig {
-  title: string;
-  subTitle: string;
+  title?: string;
+  subTitle?: string;
   intro?: string;
   paragraphs?: string[];
-  outcomes: OutcomeItem[];
+  outcomes?: OutcomeItem[];
+  imageSrc?: string;
+  imageAlt?: string;
+  footerNote?: string;
 }
 
 export const DEFAULT_OUTCOMES_CONFIG: OutcomesConfig = {

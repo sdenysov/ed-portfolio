@@ -29,6 +29,36 @@ export class ProjectMyRoleComponent {
   readonly SECTION = SECTION;
 
   private readonly configs: Partial<Record<ProjectId, ProjectMyRoleConfig>> = {
+    [ProjectId.PORTAL_CLINIC]: {
+      roleDescription:
+        'I was responsible for the end-to-end design of this concept – from defining the problem based on my healthcare experience to mapping the workflow, designing data-heavy interfaces and planning how to validate them.',
+      roles: [
+        {
+          title: '01',
+          name: 'Problem framing',
+          description:
+            '– used what I learned working on a healthcare product to define the real pain points of clinic staff and pick one high-stress scenario to solve.'
+        },
+        {
+          title: '02',
+          name: 'Workflow & logic design',
+          description:
+            '– mapped the end-to-end rescheduling flow, the priority rules and the slot-matching logic, including what happens when there is no good match'
+        },
+        {
+          title: '03',
+          name: 'Data-heavy UI design',
+          description:
+            '– designed dashboards, data tables, bulk actions and a split-view scheduler, extending the Portál design system for dense B2B screens.'
+        },
+        {
+          title: '04',
+          name: 'Edge cases & validation plan',
+          description:
+            '– designed error, empty and conflict states, and defined metrics and a test plan to validate the concept with real coordinators.'
+        }
+      ]
+    },
     [ProjectId.PROJECT_MANAGEMENT]: {
       roleDescription: 'I was responsible for leading the design side of the system initiative:',
       roles: [

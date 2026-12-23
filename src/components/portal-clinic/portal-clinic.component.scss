@@ -1,0 +1,77 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+// ========================================
+// PORTAL CLINIC COMPONENT
+// ========================================
+
+.portal-clinic {
+  ::ng-deep .outcomes {
+    .outcomes-image-container {
+      margin-top: 2.4rem;
+
+      @include mobile {
+        margin-top: 2.4rem;
+      }
+    }
+
+    .outcomes-image {
+      margin-top: 0;
+
+      @include mobile {
+        margin-top: 0;
+      }
+    }
+
+    .outcomes-footer-note {
+      margin-top: 1.6rem;
+
+      @include mobile {
+        margin-top: 1.6rem;
+      }
+    }
+  }
+}
+
+.overview-cover {
+  background: #fff;
+  border-radius: 3.2rem;
+  padding: 1.6rem;
+
+  @include tablet {
+    margin-top: $spacing-base;
+    border-radius: 2.4rem;
+    padding: 1.2rem;
+  }
+
+  @include mobile {
+    border-radius: 1.6rem;
+    padding: 0.8rem;
+  }
+}
+
+.overview-image {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+// ========================================
+// RESPONSIVE DESIGN
+// ========================================
+
+@include tablet {
+  .portal-clinic {
+    .container-fluid {
+      padding: 0 2.4rem;
+    }
+  }
+}
+
+@include mobile {
+  .portal-clinic {
+    .container-fluid {
+      padding: 0 1.2rem;
+    }
+  }
+}

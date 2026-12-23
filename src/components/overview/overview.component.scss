@@ -133,24 +133,21 @@ ul {
   text-decoration: none;
   @include typography-base($font-weight-regular, 1.6rem, 2rem);
 
+  span {
+    line-height: 1;
+  }
+
   &:hover {
     text-decoration: underline;
   }
 }
 
-// Footer icons are white (made for the dark footer), so tint them
-// with the main color via a mask instead of using the image directly.
 .social-icon {
   width: 2rem;
   height: 2rem;
   flex-shrink: 0;
-  background-color: $main-color;
-  mask-size: contain;
-  mask-repeat: no-repeat;
-  mask-position: center;
-  -webkit-mask-size: contain;
-  -webkit-mask-repeat: no-repeat;
-  -webkit-mask-position: center;
+  display: block;
+  object-fit: contain;
 }
 
 // ========================================

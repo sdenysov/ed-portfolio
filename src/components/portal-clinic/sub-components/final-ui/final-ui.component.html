@@ -1,0 +1,49 @@
+<section class="final-ui">
+  <app-section-header [section]="SECTION.PORTAL_CLINIC_FINAL_UI">
+    <p slot="subtitle" class="intro-text header-subtitle">{{ introText }}</p>
+  </app-section-header>
+
+  <div class="video-container main-video-container">
+    <video [src]="videoSrc" controls playsinline preload="metadata" class="img-fluid subsection-video"></video>
+  </div>
+
+  <!-- Step 01: Today - daily operations dashboard -->
+  <div class="subsection-container">
+    <app-section-header [section]="SECTION.PORTAL_CLINIC_STEP_TODAY">
+      <p slot="subtitle" class="header-subtitle">{{ stepToday.subtitle }}</p>
+    </app-section-header>
+    <img [src]="stepToday.imageSrc" alt="Today – daily operations dashboard" class="img-fluid subsection-image" />
+  </div>
+
+  <!-- Step 02: Impact review -->
+  <div class="subsection-container">
+    <app-section-header [section]="SECTION.PORTAL_CLINIC_STEP_IMPACT">
+      <p slot="subtitle" class="header-subtitle">{{ stepImpact.subtitle }}</p>
+    </app-section-header>
+    <img [src]="stepImpact.imageSrc" alt="Impact review screen" class="img-fluid subsection-image" />
+  </div>
+
+  <!-- Step 03: Bulk rescheduling -->
+  <div class="subsection-container">
+    <app-section-header [section]="SECTION.PORTAL_CLINIC_STEP_BULK">
+      <p slot="subtitle" class="header-subtitle">{{ stepBulk.subtitle }}</p>
+    </app-section-header>
+    <img [src]="stepBulk.imageSrc" alt="Bulk rescheduling screen" class="img-fluid subsection-image" />
+  </div>
+
+  <!-- Step 04: Notify patients -->
+  <div class="subsection-container">
+    <app-section-header [section]="SECTION.PORTAL_CLINIC_STEP_NOTIFY">
+      <p slot="subtitle" class="header-subtitle">{{ stepNotify.subtitle }}</p>
+    </app-section-header>
+    <img [src]="stepNotify.imageSrc" alt="Notify patients screen" class="img-fluid subsection-image" />
+  </div>
+
+  <!-- Step 05: Tracking & summary -->
+  <div class="subsection-container">
+    <app-section-header [section]="SECTION.PORTAL_CLINIC_STEP_TRACKING">
+      <p slot="subtitle" class="header-subtitle">{{ stepTracking.subtitle }}</p>
+    </app-section-header>
+    <img [src]="stepTracking.imageSrc" alt="Tracking & summary screen" class="img-fluid subsection-image" />
+  </div>
+</section>

@@ -43,12 +43,11 @@
           @for (social of socials; track social.name) {
             <li>
               <a [href]="social.link" target="_blank" rel="noopener noreferrer" class="social-link">
-                <span
+                <img
+                  [src]="social.heroIcon || social.icon"
+                  [alt]="social.name + ' icon'"
                   class="social-icon"
-                  aria-hidden="true"
-                  [style.mask-image]="'url(' + social.icon + ')'"
-                  [style.-webkit-mask-image]="'url(' + social.icon + ')'"
-                ></span>
+                />
                 <span>{{ social.name }}</span>
               </a>
             </li>

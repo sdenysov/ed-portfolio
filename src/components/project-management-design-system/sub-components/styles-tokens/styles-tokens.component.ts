@@ -22,22 +22,22 @@ export class StylesTokensComponent {
       {
         name: 'Neutral colors',
         images: [
-          'images/project-management-design-system/styles-tokens/colors/neutral-colors.webp'
+          'images/project-management-design-system/styles-tokens/colors/neutral-colors.png'
         ]
       },
       {
         name: 'Brand colors',
         images: [
-          'images/project-management-design-system/styles-tokens/colors/brand-colors.webp'
+          'images/project-management-design-system/styles-tokens/colors/brand-colors.png'
         ]
       },
       {
         name: 'Status colors',
         images: [
-          'images/project-management-design-system/styles-tokens/colors/status-colors-1.webp',
-          'images/project-management-design-system/styles-tokens/colors/status-colors-2.webp',
-          'images/project-management-design-system/styles-tokens/colors/status-colors-3.webp',
-          'images/project-management-design-system/styles-tokens/colors/status-colors-4.webp',
+          'images/project-management-design-system/styles-tokens/colors/status-colors-1.png',
+          'images/project-management-design-system/styles-tokens/colors/status-colors-2.png',
+          'images/project-management-design-system/styles-tokens/colors/status-colors-3.png',
+          'images/project-management-design-system/styles-tokens/colors/status-colors-4.png',
         ]
       }
     ]
@@ -50,32 +50,32 @@ export class StylesTokensComponent {
     typographyItems: [
       {
         name: 'Headlines',
-        images: ['images/project-management-design-system/styles-tokens/typography/headlines.webp']
+        images: ['images/project-management-design-system/styles-tokens/typography/headlines.png']
       },
       {
         name: 'Body',
-        images: ['images/project-management-design-system/styles-tokens/typography/body.webp']
+        images: ['images/project-management-design-system/styles-tokens/typography/body.png']
       },
       {
         name: 'UI components',
-        images: ['images/project-management-design-system/styles-tokens/typography/ui-components.webp']
+        images: ['images/project-management-design-system/styles-tokens/typography/ui-components.png']
       }
     ]
   };
 
   configSpacingSystem = {
-    contentImgSrc: 'images/project-management-design-system/styles-tokens/spacing-system/spacing-system.webp',
+    contentImgSrc: 'images/project-management-design-system/styles-tokens/spacing-system/spacing-system.png',
     subtitle: "To reduce inconsistency and ensure scalable layouts, I introduced a spacing scale based on 4px increments (4, 8, 12, 16, 24, 32, etc.). By standardizing spacing tokens (e.g., space-01, space-02, space-03), we created a predictable rhythm across components and screens. This improved visual harmony, simplified responsive design, and gave developers a single source of truth when applying margins and paddings.",
   };
 
   configShadows = {
     subtitle: "Previously, shadows were applied inconsistently, with different blur values, opacities, and colors used across the product. This led to a lack of hierarchy and sometimes even accessibility issues. To address this, I introduced a standardized elevation scale (e.g., elevation-1, elevation-2, elevation-3) with predefined shadow tokens. This created a cohesive visual hierarchy, improved clarity, and made it easier for developers to apply consistent elevation across platforms.",
-    contentImgSrc: 'images/project-management-design-system/styles-tokens/shadows/shadows.webp'
+    contentImgSrc: 'images/project-management-design-system/styles-tokens/shadows/shadows.png'
   };
 
   configIcons = {
     subtitle: "Previously, the product used mixed icon sets with inconsistent stroke weights, sizes, and styles. This created a fragmented visual language and sometimes led to confusion in meaning. To solve this, I established a unified icon library with consistent grid, stroke weight (2px), and corner radius. Each icon was designed to align to a 24px grid, ensuring crisp rendering across platforms. By standardizing the iconography, we improved clarity, visual harmony, and made it easier for designers and developers to quickly find and apply the right assets.",
-    contentImgSrc: 'images/project-management-design-system/styles-tokens/icons.webp'
+    contentImgSrc: 'images/project-management-design-system/styles-tokens/icons.png'
   };
 
   sectionImgSrc: string = 'images/project-management-design-system/styles-tokens/styles-tokens.webp';

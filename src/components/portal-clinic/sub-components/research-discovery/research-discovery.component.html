@@ -1,0 +1,40 @@
+<section class="research-discovery">
+  <app-section-header [section]="SECTION.PORTAL_CLINIC_RESEARCH_DISCOVERY">
+    <p slot="subtitle" class="intro-text header-subtitle">{{ introText }}</p>
+  </app-section-header>
+
+  <!-- Insights from real experience -->
+  <div class="subsection-container">
+    <app-section-header [section]="SECTION.PORTAL_CLINIC_INSIGHTS">
+      <div slot="subtitle" class="header-subtitle">
+        <p>{{ insights.subtitle }}</p>
+        <ul class="research-list">
+          @for (item of insights.items; track item) {
+            <li>{{ item }}</li>
+          }
+        </ul>
+      </div>
+    </app-section-header>
+  </div>
+
+  <!-- User Persona -->
+  <div class="subsection-container">
+    <app-section-header [section]="SECTION.PORTAL_CLINIC_USER_PERSONA">
+      <p slot="subtitle" class="header-subtitle">{{ userPersona.subtitle }}</p>
+    </app-section-header>
+    <img [src]="userPersona.imageSrc" alt="UX Persona - Maria, Clinic Coordinator" class="img-fluid subsection-image" />
+  </div>
+
+  <!-- 03. How research informed design -->
+  <div class="subsection-container">
+    <app-section-header [section]="SECTION.PORTAL_CLINIC_RESEARCH_INFORMED_DESIGN">
+      <div slot="subtitle" class="header-subtitle">
+        <ul class="research-list">
+          @for (item of researchInformedDesign.items; track item) {
+            <li>{{ item }}</li>
+          }
+        </ul>
+      </div>
+    </app-section-header>
+  </div>
+</section>

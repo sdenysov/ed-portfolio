@@ -5,7 +5,9 @@
       (buttonClick)="onBackButtonClick()">
     </app-text-arrow-button>
     <div class="project-container">
-      @if (project.id === ProjectId.PROJECT_MANAGEMENT) {
+      @if (project.id === ProjectId.PORTAL_CLINIC) {
+        <app-portal-clinic></app-portal-clinic>
+      } @else if (project.id === ProjectId.PROJECT_MANAGEMENT) {
         <app-project-management-design-system></app-project-management-design-system>
       } @else if (project.id === ProjectId.ROUTIQ) {
         <app-routiq></app-routiq>

@@ -1,0 +1,76 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+// ========================================
+// PORTAL CLINIC IDEATION & USER FLOW
+// ========================================
+
+.ideation {
+  @include case-study-section;
+
+  ::ng-deep .section-header-title-section {
+    margin-bottom: 3.2rem;
+
+    .section-header-title {
+      @include case-study-section-title;
+    }
+  }
+}
+
+.header-subtitle.intro-text {
+  @include typography-base($font-weight-regular, 1.8rem, 3rem);
+
+  @include tablet {
+    @include typography-base($font-weight-regular, 1.6rem, 2.6rem);
+  }
+
+  @include mobile {
+    @include typography-base($font-weight-regular, 1.4rem, 2.4rem);
+  }
+}
+
+.subsection-container {
+  @include case-study-subsection-container;
+
+  ::ng-deep .section-header {
+    @include mobile {
+      margin-bottom: 2.4rem;
+    }
+
+    .section-header-title-section {
+      min-height: auto;
+    }
+
+    .section-header-title {
+      @include case-study-subsection-header-title;
+    }
+  }
+}
+
+.header-subtitle {
+  max-width: 60%;
+  @include case-study-subsection-header-subtitle;
+
+  &.subtitle-paragraphs {
+    display: flex;
+    flex-direction: column;
+    gap: $spacing-small;
+
+    p {
+      white-space: pre-line;
+      margin: 0;
+    }
+
+    @include tablet {
+      gap: $spacing-xs;
+    }
+
+    @include mobile {
+      gap: $spacing-xs;
+    }
+  }
+}
+
+.subsection-image {
+  @include case-study-subsection-image;
+}
