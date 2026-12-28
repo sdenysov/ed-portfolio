@@ -1,0 +1,85 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+// ========================================
+// CAREPORT — THE LANDING PAGE
+// ========================================
+
+.careport-landing-page {
+  @include case-study-section;
+
+  ::ng-deep .section-header-title-section {
+    margin-bottom: 3.2rem;
+
+    .section-header-title {
+      @include case-study-section-title;
+    }
+  }
+}
+
+.intro-text-container {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-xs;
+  max-width: 60%;
+
+  @include tablet {
+    max-width: 100%;
+    gap: $spacing-small;
+  }
+}
+
+.intro-text {
+  @include typography-base($font-weight-regular, 1.8rem, 3rem);
+  color: $main-color;
+
+  @include tablet {
+    @include typography-base($font-weight-regular, 1.6rem, 2.6rem);
+  }
+
+  @include mobile {
+    @include typography-base($font-weight-regular, 1.4rem, 2.4rem);
+  }
+}
+
+.video-container {
+  width: 100%;
+  border-radius: 3.2rem;
+  overflow: hidden;
+
+  @include tablet {
+    border-radius: 2.4rem;
+  }
+
+  @include mobile {
+    border-radius: 1.6rem;
+  }
+}
+
+.main-video-container {
+  margin-top: 6.4rem;
+
+  @include tablet {
+    margin-top: $spacing-base;
+  }
+
+  @include mobile {
+    margin-top: 2.4rem;
+  }
+}
+
+.subsection-video {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 3.2rem;
+  background: #000;
+
+  @include tablet {
+    border-radius: 2.4rem;
+  }
+
+  @include mobile {
+    border-radius: 1.6rem;
+  }
+}

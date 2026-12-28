@@ -1,0 +1,12 @@
+<section class="careport-landing-page">
+  <app-section-header [section]="SECTION.CAREPORT_LANDING_PAGE">
+    <div slot="subtitle" class="intro-text-container">
+      <p class="intro-text">{{ introText.paragraph1 }}</p>
+      <p class="intro-text">{{ introText.paragraph2 }}</p>
+    </div>
+  </app-section-header>
+
+  <div class="video-container main-video-container">
+    <video [src]="videoSrc" controls playsinline preload="metadata" class="img-fluid subsection-video"></video>
+  </div>
+</section>

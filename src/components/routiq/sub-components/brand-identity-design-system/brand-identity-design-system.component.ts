@@ -28,7 +28,7 @@ export class BrandIdentityDesignSystemComponent {
     subtitle:
       'Brand colors support the experience by balancing energy (action) with calmness (focus).',
     description: 'Each color is defined with a token, role, and usage example, allowing for consistent application across UI components. Background, text, border, and hover states are included to ensure flexibility in different contexts (e.g., inline messages, banners, buttons, or icons).',
-    contentImgSrc: 'images/routiq/brand-identity-design-system/colors.webp'
+    contentImgSrc: 'images/routiq/brand-identity-design-system/colors.png'
   };
 
   configTypography = {
@@ -36,11 +36,11 @@ export class BrandIdentityDesignSystemComponent {
     typographyItems: [
       {
         name: 'Headline',
-        images: ['images/routiq/brand-identity-design-system/headline.webp']
+        images: ['images/routiq/brand-identity-design-system/headline.png']
       },
       {
         name: 'iOS native typography',
-        images: ['images/routiq/brand-identity-design-system/typoghraphy.webp']
+        images: ['images/routiq/brand-identity-design-system/typoghraphy.png']
       }
     ]
   };
@@ -48,18 +48,18 @@ export class BrandIdentityDesignSystemComponent {
   spacingSystem = {
     subtitle:
       'To ensure scalable layouts, I introduced a spacing scale based on 4px increments. By standardizing spacing tokens (e.g., space-01, space-02, space-03), we created a predictable rhythm across components and screens.',
-    contentImgSrc: 'images/routiq/brand-identity-design-system/spacing.webp'
+    contentImgSrc: 'images/routiq/brand-identity-design-system/spacing.png'
   };
 
   cornerRadiusSystem = {
     subtitle:
       'Routiq uses a soft corner radius system to create a modern, approachable, and visually calm experience. Rounded corners help reduce visual sharpness and support the app’s focus on clarity and ease of use.',
-    contentImgSrc: 'images/routiq/brand-identity-design-system/corner-radius.webp'
+    contentImgSrc: 'images/routiq/brand-identity-design-system/corner-radius.png'
   };
 
   iconography = {
     subtitle:
       'Routiq uses a lightweight outline icon system inspired by native platform conventions. Icons prioritize clarity and fast recognition while maintaining a minimal visual language aligned with the product experience.',
-    contentImgSrc: 'images/routiq/brand-identity-design-system/icons.webp'
+    contentImgSrc: 'images/routiq/brand-identity-design-system/icons.png'
   };
 }

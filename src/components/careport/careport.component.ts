@@ -13,6 +13,7 @@ import { ProjectMyRoleComponent } from '../case-studies-common-components/projec
 import { OutcomesComponent, OutcomesConfig } from '../case-studies-common-components/outcomes/outcomes.component';
 import { CareportResearchDiscoveryComponent } from './sub-components/research-discovery/research-discovery.component';
 import { CareportBrandIdentityComponent } from './sub-components/brand-identity/brand-identity.component';
+import { CareportLandingPageComponent } from './sub-components/landing-page/landing-page.component';
 
 @Component({
   selector: 'app-careport',
@@ -26,6 +27,7 @@ import { CareportBrandIdentityComponent } from './sub-components/brand-identity/
     ProjectMyRoleComponent,
     CareportResearchDiscoveryComponent,
     CareportBrandIdentityComponent,
+    CareportLandingPageComponent,
     OutcomesComponent
   ],
   templateUrl: './careport.component.html',
@@ -51,7 +53,7 @@ export class CareportComponent {
     { text: '(Link to website)', value: 'https://portallandingsite.netlify.app', href: 'https://portallandingsite.netlify.app' }
   ];
 
-  overviewImageSrc = 'images/care-port/careport-cover.png';
+  overviewImageSrc = 'images/care-port/careport-cover.webp';
 
   outcomesConfig: OutcomesConfig = {
     title: '"Your health, finally in your hands."',

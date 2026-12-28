@@ -52,7 +52,7 @@ export class PortalClinicComponent {
     { text: '(Year)', value: '2026' }
   ];
 
-  overviewImageSrc = 'images/portal-clinic/portal-clinic-cover.png';
+  overviewImageSrc = 'images/portal-clinic/Cover.webp';
 
   outcomesConfig: OutcomesConfig = {
     paragraphs: [

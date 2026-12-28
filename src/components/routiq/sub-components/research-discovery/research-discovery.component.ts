@@ -21,7 +21,7 @@ export class ResearchDiscoveryComponent {
 
   competitorAnalysis = {
     subtitle: 'Current tools excel at parts of the problem: Todoist and Notion for structure, Motion for scheduling, Habit app for routines. But none combines a mobile-first flow editor, a personalized next-step engine, and lightweight personal automation with transparent recommendations. Routiq fills this gap by offering flow-aware, explainable suggestions and a focus-first mobile experience that helps users decide fast and act with clarity.',
-    contentImgSrc: 'images/routiq/research-discovery/competitors-image.webp'
+    contentImgSrc: 'images/routiq/research-discovery/competitors-image.png'
   };
 
   survey = {
@@ -32,8 +32,8 @@ export class ResearchDiscoveryComponent {
 
   userPersonas = {
     subtitle: 'Based on collected survey data and early user insights, I developed two primary personas representing distinct user groups: individuals seeking simple task guidance and users requiring structured workflows with dependencies. These personas informed feature prioritization and interaction design.',
-    contentImgSrc: 'images/routiq/research-discovery/persona1.webp',
-    contentImgSrc2: 'images/routiq/research-discovery/persona2.webp'
+    contentImgSrc: 'images/routiq/research-discovery/persona1.png',
+    contentImgSrc2: 'images/routiq/research-discovery/persona2.png'
   };
 
   researchInformedDesign = {

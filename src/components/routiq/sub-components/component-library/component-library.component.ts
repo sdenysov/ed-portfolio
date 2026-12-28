@@ -21,25 +21,25 @@ export class ComponentLibraryComponent {
   buttonsRoutiq = {
     subtitle:
       'Buttons follow mobile interaction patterns to create a familiar and intuitive experience. Primary, secondary, and destructive button variants were designed to support different levels of emphasis while maintaining visual consistency across the app.',
-    contentImgSrc: 'images/routiq/component-library/buttons.webp'
+    contentImgSrc: 'images/routiq/component-library/buttons.png'
   };
 
   inputsRoutiq = {
     subtitle:
       'Input fields are based on native mobile conventions to ensure readability, accessibility, and ease of use.',
-    contentImgSrc: 'images/routiq/component-library/inputs.webp'
+    contentImgSrc: 'images/routiq/component-library/inputs.png'
   };
 
   navigationRoutiq = {
     subtitle:
       'Navigation patterns follow platform-specific guidelines, using native bottom navigation structures and interaction behaviors. This approach helps reduce learning effort and creates a more natural experience for both iOS and Android users.',
-    contentImgSrc: 'images/routiq/component-library/navigation.webp'
+    contentImgSrc: 'images/routiq/component-library/navigation.png'
   };
 
   cardsRoutiq = {
     subtitle:
       'The task card is the core custom component within Routiq. It was designed to present tasks, subtasks, priorities, and progress in a compact and scannable format.',
-    contentImgSrc: 'images/routiq/component-library/cards.webp'
+    contentImgSrc: 'images/routiq/component-library/cards.png'
   };
 }
 

@@ -22,22 +22,22 @@ export class StylesTokensComponent {
       {
         name: 'Neutral colors',
         images: [
-          'images/project-management-design-system/styles-tokens/colors/neutral-colors.png'
+          'images/project-management-design-system/styles-tokens/colors/neutral-colors.webp'
         ]
       },
       {
         name: 'Brand colors',
         images: [
-          'images/project-management-design-system/styles-tokens/colors/brand-colors.png'
+          'images/project-management-design-system/styles-tokens/colors/brand-colors.webp'
         ]
       },
       {
         name: 'Status colors',
         images: [
-          'images/project-management-design-system/styles-tokens/colors/status-colors-1.png',
-          'images/project-management-design-system/styles-tokens/colors/status-colors-2.png',
-          'images/project-management-design-system/styles-tokens/colors/status-colors-3.png',
-          'images/project-management-design-system/styles-tokens/colors/status-colors-4.png',
+          'images/project-management-design-system/styles-tokens/colors/status-colors-1.webp',
+          'images/project-management-design-system/styles-tokens/colors/status-colors-2.webp',
+          'images/project-management-design-system/styles-tokens/colors/status-colors-3.webp',
+          'images/project-management-design-system/styles-tokens/colors/status-colors-4.webp',
         ]
       }
     ]
@@ -70,7 +70,7 @@ export class StylesTokensComponent {
 
   configShadows = {
     subtitle: "Previously, shadows were applied inconsistently, with different blur values, opacities, and colors used across the product. This led to a lack of hierarchy and sometimes even accessibility issues. To address this, I introduced a standardized elevation scale (e.g., elevation-1, elevation-2, elevation-3) with predefined shadow tokens. This created a cohesive visual hierarchy, improved clarity, and made it easier for developers to apply consistent elevation across platforms.",
-    contentImgSrc: 'images/project-management-design-system/styles-tokens/shadows/shadows.png'
+    contentImgSrc: 'images/project-management-design-system/styles-tokens/shadows/shadows.webp'
   };
 
   configIcons = {
