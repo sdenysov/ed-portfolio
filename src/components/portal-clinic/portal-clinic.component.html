@@ -5,23 +5,23 @@
     [subtitleItems]="subtitleItems">
   </app-project-case-study-header>
 
-  <div class="overview-cover">
-    <img [src]="overviewImageSrc" alt="Portál Clinic – bulk scheduling flow hero cover" class="overview-image" />
+  <div class="overview-cover" appScrollAnimation animationDelay="0.1s">
+    <img [src]="overviewImageSrc" alt="Portál Clinic – bulk rescheduling flow hero cover" class="overview-image" />
   </div>
 
-  <app-project-problems [projectId]="currentProjectId"></app-project-problems>
+  <app-project-problems [projectId]="currentProjectId" appScrollAnimation animationDelay="0.1s"></app-project-problems>
 
-  <app-project-goals [projectId]="currentProjectId"></app-project-goals>
+  <app-project-goals [projectId]="currentProjectId" appScrollAnimation animationDelay="0.1s"></app-project-goals>
 
-  <app-project-my-role [projectId]="currentProjectId"></app-project-my-role>
+  <app-project-my-role [projectId]="currentProjectId" appScrollAnimation animationDelay="0.1s"></app-project-my-role>
 
-  <app-portal-clinic-research-discovery></app-portal-clinic-research-discovery>
+  <app-portal-clinic-research-discovery appScrollAnimation animationDelay="0.1s"></app-portal-clinic-research-discovery>
 
-  <app-portal-clinic-ideation></app-portal-clinic-ideation>
+  <app-portal-clinic-ideation appScrollAnimation animationDelay="0.1s"></app-portal-clinic-ideation>
 
-  <app-portal-clinic-final-ui></app-portal-clinic-final-ui>
+  <app-portal-clinic-final-ui appScrollAnimation animationDelay="0.1s"></app-portal-clinic-final-ui>
 
-  <app-outcomes [outcomesConfig]="outcomesConfig"></app-outcomes>
+  <app-outcomes [outcomesConfig]="outcomesConfig" appScrollAnimation animationDelay="0.1s"></app-outcomes>
 
-  <app-explore-more [currentProjectId]="currentProjectId"></app-explore-more>
+  <app-explore-more [currentProjectId]="currentProjectId" appScrollAnimation animationDelay="0.1s"></app-explore-more>
 </section>

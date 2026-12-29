@@ -13,6 +13,7 @@ import {
 import { ProjectProblemsComponent } from '../case-studies-common-components/project-problems/project-problems.component';
 import { ProjectGoalsComponent } from '../case-studies-common-components/project-goals/project-goals.component';
 import { ProjectMyRoleComponent } from '../case-studies-common-components/project-my-role/project-my-role.component';
+import { ScrollAnimationDirective } from '../../directives/scroll-animation.directive';
 
 @Component({
   selector: 'app-project-management-design-system',
@@ -26,7 +27,8 @@ import { ProjectMyRoleComponent } from '../case-studies-common-components/projec
     ProjectCaseStudyHeaderComponent,
     ProjectProblemsComponent,
     ProjectGoalsComponent,
-    ProjectMyRoleComponent
+    ProjectMyRoleComponent,
+    ScrollAnimationDirective
   ],
   templateUrl: './project-management-design-system.component.html',
   styleUrl: './project-management-design-system.component.scss',

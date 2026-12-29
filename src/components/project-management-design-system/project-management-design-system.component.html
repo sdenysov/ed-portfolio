@@ -4,12 +4,12 @@
     [overviewItem]="overviewSubtitleItem"
     [subtitleItems]="subtitleItems">
   </app-project-case-study-header>
-  <img [src]="overviewImageSrc" alt="Design system components: sign-in form, toggle, tags and contrast check" class="overview-image img-fluid" />
-  <app-project-problems [projectId]="currentProjectId"></app-project-problems>
-  <app-project-goals [projectId]="currentProjectId"></app-project-goals>
-  <app-project-my-role [projectId]="currentProjectId"></app-project-my-role>
-  <app-styles-tokens></app-styles-tokens>
-  <app-components-section></app-components-section>
-  <app-outcomes></app-outcomes>
-  <app-explore-more [currentProjectId]="currentProjectId"></app-explore-more>
+  <img [src]="overviewImageSrc" alt="Design system components: sign-in form, toggle, tags and contrast check" class="overview-image img-fluid" appScrollAnimation animationDelay="0.1s" />
+  <app-project-problems [projectId]="currentProjectId" appScrollAnimation animationDelay="0.1s"></app-project-problems>
+  <app-project-goals [projectId]="currentProjectId" appScrollAnimation animationDelay="0.1s"></app-project-goals>
+  <app-project-my-role [projectId]="currentProjectId" appScrollAnimation animationDelay="0.1s"></app-project-my-role>
+  <app-styles-tokens appScrollAnimation animationDelay="0.1s"></app-styles-tokens>
+  <app-components-section appScrollAnimation animationDelay="0.1s"></app-components-section>
+  <app-outcomes appScrollAnimation animationDelay="0.1s"></app-outcomes>
+  <app-explore-more [currentProjectId]="currentProjectId" appScrollAnimation animationDelay="0.1s"></app-explore-more>
 </section>

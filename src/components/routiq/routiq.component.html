@@ -5,27 +5,27 @@
     [subtitleItems]="subtitleItems">
   </app-project-case-study-header>
 
-  <div class="overview-cover">
+  <div class="overview-cover" appScrollAnimation animationDelay="0.1s">
     <img [src]="overviewImageSrc" alt="Routiq app on an iPhone" class="overview-image" />
   </div>
 
-  <app-project-problems [projectId]="currentProjectId"></app-project-problems>
+  <app-project-problems [projectId]="currentProjectId" appScrollAnimation animationDelay="0.1s"></app-project-problems>
 
-  <app-project-goals [projectId]="currentProjectId"></app-project-goals>
+  <app-project-goals [projectId]="currentProjectId" appScrollAnimation animationDelay="0.1s"></app-project-goals>
 
-  <app-project-my-role [projectId]="currentProjectId"></app-project-my-role>
+  <app-project-my-role [projectId]="currentProjectId" appScrollAnimation animationDelay="0.1s"></app-project-my-role>
 
-  <app-research-discovery></app-research-discovery>
+  <app-research-discovery appScrollAnimation animationDelay="0.1s"></app-research-discovery>
 
-  <app-brand-identity-design-system></app-brand-identity-design-system>
+  <app-brand-identity-design-system appScrollAnimation animationDelay="0.1s"></app-brand-identity-design-system>
 
-  <app-component-library></app-component-library>
+  <app-component-library appScrollAnimation animationDelay="0.1s"></app-component-library>
 
-  <app-ideation></app-ideation>
+  <app-ideation appScrollAnimation animationDelay="0.1s"></app-ideation>
 
-  <app-final-ui></app-final-ui>
+  <app-final-ui appScrollAnimation animationDelay="0.1s"></app-final-ui>
 
-  <app-outcomes [outcomesConfig]="outcomesConfig"></app-outcomes>
+  <app-outcomes [outcomesConfig]="outcomesConfig" appScrollAnimation animationDelay="0.1s"></app-outcomes>
 
-  <app-explore-more [currentProjectId]="currentProjectId"></app-explore-more>
+  <app-explore-more [currentProjectId]="currentProjectId" appScrollAnimation animationDelay="0.1s"></app-explore-more>
 </section>

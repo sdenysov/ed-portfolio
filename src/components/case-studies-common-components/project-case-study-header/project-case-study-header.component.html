@@ -1,4 +1,13 @@
-<h1 class="project-title">{{ projectTitle }}</h1>
+<h1 class="project-title">
+  <span class="visually-hidden">{{ projectTitle }}</span>
+  @for (word of titleWords; track $index; let last = $last) {
+    <span class="word" aria-hidden="true">
+      @for (c of word; track $index) {
+        <span class="char" [style.animation-delay.s]="c.delay">{{ c.char }}</span>
+      }
+    </span>@if (!last) { {{ ' ' }} }
+  }
+</h1>
 
 <div class="project-subtitile">
   <div class="project-overview">

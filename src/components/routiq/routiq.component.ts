@@ -16,6 +16,7 @@ import { ComponentLibraryComponent } from './sub-components/component-library/co
 import { IdeationComponent } from './sub-components/ideation/ideation.component';
 import { FinalUiComponent } from './sub-components/final-ui/final-ui.component';
 import { OutcomesComponent, OutcomesConfig } from '../case-studies-common-components/outcomes/outcomes.component';
+import { ScrollAnimationDirective } from '../../directives/scroll-animation.directive';
 
 @Component({
   selector: 'app-routiq',
@@ -32,7 +33,8 @@ import { OutcomesComponent, OutcomesConfig } from '../case-studies-common-compon
     ComponentLibraryComponent,
     IdeationComponent,
     FinalUiComponent,
-    OutcomesComponent
+    OutcomesComponent,
+    ScrollAnimationDirective
 ],
   templateUrl: './routiq.component.html',
   styleUrl: './routiq.component.scss',
@@ -40,7 +42,7 @@ import { OutcomesComponent, OutcomesConfig } from '../case-studies-common-compon
 })
 export class RoutiqComponent {
   currentProjectId = ProjectId.ROUTIQ;
-  projectTitle = 'Routiq – algorithm-driven productivity mobile app';
+  projectTitle = 'Routiq – productivity mobile app';
 
   overviewSubtitleItem: ProjectCaseStudyOverviewItem = {
     text: '(Overview)',

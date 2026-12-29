@@ -7,7 +7,7 @@ import { Directive, ElementRef, Input, OnDestroy, AfterViewInit, Renderer2 } fro
 export class ScrollAnimationDirective implements AfterViewInit, OnDestroy {
   @Input() animationType: 'base' | 'fade' | 'slide-up' | 'slide-left' | 'scale' = 'slide-up';
   @Input() animationDelay: string = '0.5s';
-  @Input() threshold: number = 0.1;
+  @Input() threshold: number = 0;
 
   private intersectionObserver?: IntersectionObserver;
 

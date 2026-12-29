@@ -157,52 +157,28 @@ ul {
 // → details slide in from the right (0.8s) → title letters reveal from
 // the edges inwards (1s+, per-letter delays set in the component).
 
-$intro-ease: cubic-bezier(0.22, 1, 0.36, 1);
-
-@keyframes overview-scale-in {
-  from { transform: scale(0); }
-  to { transform: scale(1); }
-}
-
-@keyframes overview-slide-in-left {
-  from { opacity: 0; transform: translateX(-10rem); }
-  to { opacity: 1; transform: translateX(0); }
-}
-
-@keyframes overview-slide-in-right {
-  from { opacity: 0; transform: translateX(10rem); }
-  to { opacity: 1; transform: translateX(0); }
-}
-
-@keyframes overview-char-in {
-  from { opacity: 0; transform: scale(0.7); }
-  to { opacity: 1; transform: scale(1); }
-}
-
 .overview {
   overflow-x: clip; // keep the slide-ins from causing a horizontal scrollbar
 }
 
 .overview-photo {
-  animation: overview-scale-in 1.2s $intro-ease both;
+  @include intro-scale-in(1.2s);
 }
 
 .overview-about {
-  animation: overview-slide-in-left 1s $intro-ease 0.4s both;
+  @include intro-slide-left(1s, 0.4s);
 }
 
 .overview-details {
-  animation: overview-slide-in-right 1s $intro-ease 0.8s both;
+  @include intro-slide-right(1s, 0.8s);
 }
 
 .word {
-  display: inline-block;
-  white-space: nowrap;
+  @include intro-word;
 }
 
 .char {
-  display: inline-block;
-  animation: overview-char-in 0.8s $intro-ease both; // delay comes from the template
+  @include intro-char-reveal;
 }
 
 @media (prefers-reduced-motion: reduce) {

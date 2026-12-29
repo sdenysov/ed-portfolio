@@ -15,6 +15,8 @@ import { CareportResearchDiscoveryComponent } from './sub-components/research-di
 import { CareportBrandIdentityComponent } from './sub-components/brand-identity/brand-identity.component';
 import { CareportLandingPageComponent } from './sub-components/landing-page/landing-page.component';
 
+import { ScrollAnimationDirective } from '../../directives/scroll-animation.directive';
+
 @Component({
   selector: 'app-careport',
   standalone: true,
@@ -28,7 +30,8 @@ import { CareportLandingPageComponent } from './sub-components/landing-page/land
     CareportResearchDiscoveryComponent,
     CareportBrandIdentityComponent,
     CareportLandingPageComponent,
-    OutcomesComponent
+    OutcomesComponent,
+    ScrollAnimationDirective
   ],
   templateUrl: './careport.component.html',
   styleUrl: './careport.component.scss',

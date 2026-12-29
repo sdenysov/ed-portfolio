@@ -101,21 +101,26 @@ $container-max-width: 1920px;
 
 // Apply mixins to classes that the directive will use
 .scroll-animation-base {
+  display: block;
   @include scroll-animation-base;
 }
 
 .scroll-animation-fade {
+  display: block;
   @include scroll-animation-fade;
 }
 
 .scroll-animation-slide-up {
+  display: block;
   @include scroll-animation-slide-up;
 }
 
 .scroll-animation-slide-left {
+  display: block;
   @include scroll-animation-slide-left;
 }
 
 .scroll-animation-scale {
+  display: block;
   @include scroll-animation-scale;
 }

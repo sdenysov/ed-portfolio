@@ -14,6 +14,7 @@ import { OutcomesComponent, OutcomesConfig } from '../case-studies-common-compon
 import { PortalClinicResearchDiscoveryComponent } from './sub-components/research-discovery/research-discovery.component';
 import { PortalClinicIdeationComponent } from './sub-components/ideation/ideation.component';
 import { PortalClinicFinalUiComponent } from './sub-components/final-ui/final-ui.component';
+import { ScrollAnimationDirective } from '../../directives/scroll-animation.directive';
 
 @Component({
   selector: 'app-portal-clinic',
@@ -28,7 +29,8 @@ import { PortalClinicFinalUiComponent } from './sub-components/final-ui/final-ui
     PortalClinicResearchDiscoveryComponent,
     PortalClinicIdeationComponent,
     PortalClinicFinalUiComponent,
-    OutcomesComponent
+    OutcomesComponent,
+    ScrollAnimationDirective
   ],
   templateUrl: './portal-clinic.component.html',
   styleUrl: './portal-clinic.component.scss',
@@ -36,7 +38,7 @@ import { PortalClinicFinalUiComponent } from './sub-components/final-ui/final-ui
 })
 export class PortalClinicComponent {
   currentProjectId = ProjectId.PORTAL_CLINIC;
-  projectTitle = 'Portál Clinic – bulk scheduling flow';
+  projectTitle = 'Portál Clinic – bulk rescheduling flow';
 
   overviewSubtitleItem: ProjectCaseStudyOverviewItem = {
     text: '(Overview)',
